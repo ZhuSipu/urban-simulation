@@ -1,0 +1,6 @@
+﻿批次编号,接收状态,原件,整理表,人数,字段版本,QID核查,历史输入匹配数,批内输入重复数,匹配较早批次的行数
+Batch 01,已接收,archive/2026-11-30/data/Batch1_Q_Out.xlsx,data/city/Batch1_Q_Out.csv,30,v1,1–30 各一次,14,0,0
+Batch 02,已接收,archive/2026-11-30/data/Batch2_Q_Out.xlsx,data/city/Batch2_Q_Out.csv,30,v1,1–30 各一次,12,0,0
+Batch 03,待接收,,,,,,,,
+Batch 04,待接收,,,,,,,,
+Batch 05,待接收,,,,,,,,

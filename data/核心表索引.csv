@@ -1,0 +1,20 @@
+﻿工作表,一行代表什么,主键,怎样连接,来源（项目根目录相对路径）,整理脚本,整理规则
+data/survey/问卷整理.csv,一份历史答卷,respondent_id,对应原件的序号。source_excel_row 指向原表行号,archive/2026-11-30/data/Raw_Out.xlsx,scripts/prepare_data.py,保留全部答卷。解码文本、统一日期和数值格式、标记缺失并增加原行号
+data/survey/字段字典.csv,一个整理字段,字段名,字段名对应问卷整理表的列。原始表头对应工作簿首行,archive/2026-11-30/data/Raw_Out.xlsx,scripts/prepare_data.py,映射103个原始字段并登记新增的原行号字段。按全体答卷统计缺失
+data/survey/类别取值字典.csv,一个字段的一种实际取值,字段名+实际取值,字段名连接字段字典,archive/2026-11-30/data/Raw_Out.xlsx,scripts/prepare_data.py,统计非缺失值的出现次数和比例。多选字段按整条原回答计数
+data/survey/休闲目的地分布.csv,一个距离档的一种目的地答案,target+destination,target 的 a/b/c 对应 Q38/Q39/Q40。标准地点可按 destination 连接目的地表,archive/2026-11-30/data/Raw_Out.xlsx,scripts/prepare_data.py,去除附注后逐档统计人数和占比，保留其他
+data/survey/日常出行长表.csv,一名受访者的一种日常活动,respondent_id+activity,respondent_id 连接问卷整理表,archive/2026-11-30/data/Raw_Out.xlsx,scripts/prepare_data.py,拆为购物、就医、自习、锻炼四行。分开保存方式和补充文本
+data/survey/休闲目的地长表.csv,一名受访者的一个距离档,respondent_id+alternative,respondent_id 连接问卷整理表。alternative 的 A/B/C 对应近/中/远,archive/2026-11-30/data/Raw_Out.xlsx,scripts/prepare_data.py,按距离档拆行，保留目的地、补充文本和后续追问
+data/survey/外卖地点长表.csv,一名受访者的一个订餐地点顺位,respondent_id+location_rank,respondent_id 连接问卷整理表,archive/2026-11-30/data/Raw_Out.xlsx,scripts/prepare_data.py,分别记录第一和第二处及其地点状态
+data/survey/多选选项长表.csv,一名受访者在一题中勾选的一个选项,respondent_id+field+option_order,respondent_id 连接问卷整理表。field 连接字段字典的字段名,archive/2026-11-30/data/Raw_Out.xlsx,scripts/prepare_data.py,按原分隔符拆行，保留选项顺序和补充文本
+data/city/train.csv,一份与已收测试输入无重叠的历史答卷,respondent_id,连接问卷整理表与样本与七折表,archive/2026-11-30/data/Raw_Out.xlsx|data/city/测试批次清单.csv|data/survey/字段字典.csv,scripts/prepare_model_inputs.py,统一清洗共同输入。隔离与任一批完全相同的输入向量。附三档标签和质量标记
+data/city/测试批次清单.csv,一个城市测试批次,批次编号,原件对照归档清单。整理表路径关联批次内的 QID,archive/清单.csv,scripts/prepare_model_inputs.py,成员按到件情况登记原件。程序核对归档值、字段与 QID 后回填核查结果
+data/city/Batch*_Q_Out.csv,一个城市测试批次中的一名学生,批次编号+QID,批次编号由清单中的整理表路径确定。QID 只在该批内使用,data/city/测试批次清单.csv|data/survey/字段字典.csv,scripts/prepare_model_inputs.py,从清单中该批原件读取并映射共同输入。保留 QID，附跳题和出行回答核查标记
+data/places/目的地.csv,一个问卷标准地点,调查地点,通过目的地名称连接选项或候选设施,archive/2026-11-30/文档/目的地特征表_23个地点.csv,scripts/import_member_tables.py,统一地点键并保留原分档和选择人数。团队按来源补充地点资料
+data/places/候选设施.csv,一个适用范围中的一个候选设施,适用范围+候选POI,按调查地点连接目的地表。校园基准与独立医疗候选单列,archive/2026-11-30/contributions/campus-leisure-survey/目的地_POI初筛.csv|data/places/目的地.csv,scripts/import_member_tables.py,核对地点原名及人数并区分适用范围。地点人数仅存于目的地表
+data/validation/样本与七折.csv,一份历史答卷的质量筛选结果和测试折,respondent_id,对应原始序号。保留标记连接 Clean_Final 的清洗后数据,archive/2026-11-30/data/Raw_Out.xlsx|archive/2026-11-30/clean_data/Clean_Final.xlsx|archive/2026-11-30/create_folds/outputs/folds/,scripts/import_member_tables.py,合并保留与剔除名单。核查各折训练与测试序号互补，按序号并入测试折
+data/validation/二元组合信号.csv,一对因素的一种缺失组合,因素对+缺失组合,按因素对和组合文字查原表,archive/2026-11-30/read_data/二元组合统计.xlsx,scripts/import_member_tables.py,提取信号清单工作表
+data/neighborhood/Batch01_v3.csv,街区赛道 Batch 01 v3 的一个题号,QID,仅在此赛道、批次及版本内对照答案页,archive/2026-11-30/街区赛道_Batch01_答案.xlsx,scripts/import_member_tables.py,取答案页的两处订餐频次并按核对页检查选项序号
+data/research/研究假设.csv,成员提出的一个研究问题,编号,编号对应导图表的关联假设编号。按每行来源和原文行查原件,archive/清单.csv,,成员按主题归并问题，逐条记录原话、来源、可用字段和核查状态
+data/research/XMind节点与连线.csv,导图的一个节点或一条显式连线,编号,父节点与端点引用节点编号。关联假设编号指向研究假设表,archive/2026-11-30/文档/城市推演建模.md|archive/2026-11-30/城市推演思维导图.pdf,,按文字版行号记录节点层级、连线和原注
+results/实验登记.csv,一个样本版本与验证口径下的一项历史结果,任务+模型或规则+样本版本+验证及汇总方式,按每行来源路径查结果文件或成员报告,archive/清单.csv|results/,,从历史结果摘录样本、输入、验证方式及核验状态
