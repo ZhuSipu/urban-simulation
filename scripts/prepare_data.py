@@ -4,9 +4,9 @@ from collections import Counter
 from datetime import datetime
 import openpyxl, csv, json, re, html, hashlib
 
-ROOT = Path(__file__).resolve().parents[1]
-DATA_DIR = ROOT / 'data'
-SOURCE = DATA_DIR / 'Raw_Out.xlsx'
+from project_paths import RAW_SURVEY as SOURCE, SURVEY_DIR as DATA_DIR
+
+DATA_DIR.mkdir(parents=True, exist_ok=True)
 
 parser = argparse.ArgumentParser(description='从原始问卷重建整理表和字段字典。')
 parser.add_argument('--audit-dir', type=Path, help='可选的长表和核查明细输出目录。')
@@ -22,6 +22,12 @@ def save_csv(name, headers, rows, *, audit=False):
         writer = csv.writer(f)
         writer.writerow(headers)
         writer.writerows(rows)
+
+def save_long_table(name, headers, rows):
+    save_csv(name, headers, rows)
+    if AUDIT_DIR is not None and AUDIT_DIR.resolve() != DATA_DIR.resolve():
+        save_csv(name, headers, rows, audit=True)
+
 
 def norm(value):
     return html.unescape(value).strip() if isinstance(value, str) else value
@@ -150,6 +156,12 @@ for row in clean:
 wide_headers=['respondent_id','source_excel_row']+names[1:]
 wide_rows=[[r[f] for f in wide_headers] for r in clean]
 save_csv('问卷整理.csv',wide_headers,wide_rows)
+distribution = []
+for band in ('a', 'b', 'c'):
+    counts = Counter(split_detail(row[f'leisure_{band}_destination'])[0] for row in clean)
+    for place, count in counts.most_common():
+        distribution.append([band, place, count, count / len(clean)])
+save_csv('休闲目的地分布.csv', ['target', 'destination', 'n', 'share'], distribution)
 
 daily_headers=['respondent_id','source_excel_row','activity','mode_raw','mode','taxi_passengers','mode_detail','activity_time','spend','spend_field_available','travel_time','max_travel_time','offcampus_share_pct','activity_time_unit','spend_unit','travel_time_unit']
 daily=[]
@@ -158,7 +170,7 @@ for r in clean:
         p='daily_'+key+'_';mode,detail=split_detail(r[p+'mode'])
         taxi=int(detail) if mode=='打车' and detail and detail.isdigit() else None
         daily.append([r['respondent_id'],r['source_excel_row'],label,r[p+'mode'],mode,taxi,detail,r[p+'activity_time'],r.get(p+'spend'),int(p+'spend' in r),r[p+'travel_time'],r[p+'max_travel_time'],r[key+'_offcampus_pct'],'分钟（推定）','元（推定）','分钟（推定）'])
-save_csv('日常出行长表.csv',daily_headers,daily,audit=True)
+save_long_table('日常出行长表.csv',daily_headers,daily)
 
 leisure_headers=['respondent_id','source_excel_row','alternative','distance_band','destination_raw','destination','destination_detail','choice_raw','choice_in_abc','chosen','attraction','reason','activity_time','spend','mode_raw','mode','taxi_passengers','mode_detail','travel_time','max_travel_time','travel_cost','max_travel_cost','reliability_pct','min_reliability_pct','time_unit','money_unit']
 leisure=[]
@@ -169,7 +181,7 @@ for r in clean:
         mode,mode_detail=split_detail(r[p+'mode'])
         taxi=int(mode_detail) if mode=='打车' and mode_detail and mode_detail.isdigit() else None
         leisure.append([r['respondent_id'],r['source_excel_row'],letter.upper(),band,r[p+'destination'],destination,detail,r['leisure_choice'],int(in_abc),int(r['leisure_choice']=='地点'+letter.upper()) if in_abc else None,r[p+'attraction'],r[p+'reason'],r[p+'activity_time'],r[p+'spend'],r[p+'mode'],mode,taxi,mode_detail]+[r[p+s] for s in ['travel_time','max_travel_time','travel_cost','max_travel_cost','reliability_pct','min_reliability_pct']]+['分钟（推定）','元（推定）'])
-save_csv('休闲目的地长表.csv',leisure_headers,leisure,audit=True)
+save_long_table('休闲目的地长表.csv',leisure_headers,leisure)
 
 delivery_headers=['respondent_id','source_excel_row','location_rank','location_status','location_raw','location_type','location_detail','frequency','category','reasons_raw','mean_cost_yuan','platform','max_eta_minutes']
 delivery=[]
@@ -181,7 +193,7 @@ for r in clean:
         elif location=='没有第二个点外卖的地点':status='无第二地点'
         elif location is None:status='问卷跳过' if rank==2 and r['delivery_1_location']=='不点外卖' else '地点信息缺失'
         delivery.append([r['respondent_id'],r['source_excel_row'],rank,status,location,kind,detail]+[r[p+s] for s in ['frequency','category','reasons','cost']]+[r['delivery_platform'],r['delivery_max_eta']])
-save_csv('外卖地点长表.csv',delivery_headers,delivery,audit=True)
+save_long_table('外卖地点长表.csv',delivery_headers,delivery)
 
 multi=[]
 for r in clean:
@@ -190,7 +202,7 @@ for r in clean:
         for order,option in enumerate(r[field].split('┋'),1):
             value,detail=split_detail(option)
             multi.append([r['respondent_id'],r['source_excel_row'],field,order,option,value,detail])
-save_csv('多选选项长表.csv',['respondent_id','source_excel_row','field','option_order','option_raw','option','option_detail'],multi,audit=True)
+save_long_table('多选选项长表.csv',['respondent_id','source_excel_row','field','option_order','option_raw','option','option_detail'],multi)
 
 missing_counts=Counter(r[2] for r in missing)
 dict_headers=['字段名','中文含义','模块','数据类型','单位','原Excel列号','原始题号','原始表头','非缺失数','缺失数','缺失率','非缺失不同值数','说明']

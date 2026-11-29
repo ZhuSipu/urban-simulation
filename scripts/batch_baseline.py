@@ -20,11 +20,11 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 
-ROOT = Path(__file__).resolve().parents[1]
-DATA_DIR = ROOT / "data"
-DEFAULT_BATCH = DATA_DIR / "Batch1_Q_Out.xlsx"
-HISTORY = DATA_DIR / "问卷整理.csv"
-DICTIONARY = DATA_DIR / "字段字典.csv"
+from project_paths import FIRST_IMPORT, SURVEY_DIR
+
+DEFAULT_BATCH = FIRST_IMPORT / "data" / "Batch1_Q_Out.xlsx"
+HISTORY = SURVEY_DIR / "问卷整理.csv"
+DICTIONARY = SURVEY_DIR / "字段字典.csv"
 TARGETS = {
     "near": "leisure_a_destination",
     "middle": "leisure_b_destination",

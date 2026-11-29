@@ -9,7 +9,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from batch_baseline import DATA_DIR, DICTIONARY, EXCLUDED_HEADERS, ROOT, TARGETS, read_batch, without_free_text
+from batch_baseline import DICTIONARY, EXCLUDED_HEADERS, TARGETS, read_batch, without_free_text
+from project_paths import ARCHIVE, CITY_DIR, RAW_SURVEY
 
 
 ACTIVITIES = ("shopping", "medical", "study", "exercise")
@@ -72,9 +73,9 @@ def flag_summary(notes):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("batches", type=Path, nargs="*", default=[])
-    parser.add_argument("--output", type=Path, default=ROOT / "outputs" / "model_inputs")
+    parser.add_argument("--output", type=Path, default=CITY_DIR)
     args = parser.parse_args()
-    batches = args.batches or sorted(DATA_DIR.glob("Batch*_Q_Out.xlsx"))
+    batches = args.batches or sorted(ARCHIVE.glob("*/data/Batch*_Q_Out.xlsx"))
     if not batches or len({p.stem for p in batches}) != len(batches):
         parser.error("需要至少一个批次文件，且批次文件名不能重复。")
     dictionary = pd.read_csv(DICTIONARY).set_index("原始表头")
@@ -89,7 +90,7 @@ def main():
     if set(features).intersection(TARGETS.values()):
         raise ValueError("输入含目的地标签。")
     numeric = set(dictionary.loc[dictionary["数据类型"].eq("数值"), "字段名"])
-    raw_path = DATA_DIR / "Raw_Out.xlsx"
+    raw_path = RAW_SURVEY
     raw = pd.read_excel(raw_path, keep_default_na=False, dtype=object).rename(columns=dictionary["字段名"])
     ids = raw["respondent_id"]
     if ids.eq("").any() or not ids.is_unique:

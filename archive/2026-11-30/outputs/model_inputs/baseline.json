@@ -1,0 +1,131 @@
+{
+  "method": "GroupKFold(5) by department; pooled out-of-fold scores",
+  "seed": 20261106,
+  "history_size": 2607,
+  "department_count": 48,
+  "batch": {
+    "file": "Batch1_Q_Out.xlsx",
+    "rows": 30,
+    "columns": 54
+  },
+  "sha256": {
+    "Batch1_Q_Out.xlsx": "32afd899c827801c702fab36faece26a47e9fa792472b2341049d6e4a564a233",
+    "train.csv": "3d242bdd27478ec788094efd2578d951c0db3de9416205e59e2a81310afcfbd5",
+    "字段字典.csv": "7dcf153a6e1974fb2d0a0dfb93edfd2f2da40ba7286e2a4f357fc7007a186557"
+  },
+  "versions": {
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.13.1",
+    "openpyxl": "3.1.5"
+  },
+  "feature_count": 51,
+  "features": [
+    "gender",
+    "age_band",
+    "department",
+    "grade",
+    "residence",
+    "owned_transport",
+    "shared_bike_use",
+    "monthly_spend_band",
+    "weekday_study_band",
+    "weekday_society_band",
+    "weekday_leisure_band",
+    "weekday_work_band",
+    "weekday_family_band",
+    "weekday_sleep_band",
+    "restday_study_band",
+    "restday_society_band",
+    "restday_leisure_band",
+    "restday_work_band",
+    "restday_family_band",
+    "restday_sleep_band",
+    "mobile_operator",
+    "shopping_online_pct",
+    "shopping_oncampus_pct",
+    "shopping_offcampus_pct",
+    "medical_oncampus_pct",
+    "medical_offcampus_pct",
+    "study_oncampus_pct",
+    "study_offcampus_pct",
+    "exercise_oncampus_pct",
+    "exercise_offcampus_pct",
+    "daily_shopping_activity_time",
+    "daily_medical_activity_time",
+    "daily_study_activity_time",
+    "daily_exercise_activity_time",
+    "daily_shopping_spend",
+    "daily_study_spend",
+    "daily_exercise_spend",
+    "daily_shopping_mode",
+    "daily_medical_mode",
+    "daily_study_mode",
+    "daily_exercise_mode",
+    "daily_shopping_travel_time",
+    "daily_medical_travel_time",
+    "daily_study_travel_time",
+    "daily_exercise_travel_time",
+    "daily_shopping_max_travel_time",
+    "daily_medical_max_travel_time",
+    "daily_study_max_travel_time",
+    "daily_exercise_max_travel_time",
+    "delivery_platform",
+    "delivery_max_eta"
+  ],
+  "excluded_headers_present": [
+    "QID",
+    "所用时间",
+    "4、你的班级是？"
+  ],
+  "scores_by_distance": {
+    "near": {
+      "majority": {
+        "accuracy": 0.6313770617568086,
+        "macro_f1": 0.08600465031219792
+      },
+      "logit": {
+        "accuracy": 0.6141158419639432,
+        "macro_f1": 0.11403983671232358
+      },
+      "extra_trees": {
+        "accuracy": 0.6221710778672804,
+        "macro_f1": 0.10403757619438335
+      }
+    },
+    "middle": {
+      "majority": {
+        "accuracy": 0.271192942079018,
+        "macro_f1": 0.04266747133373567
+      },
+      "logit": {
+        "accuracy": 0.22209436133486765,
+        "macro_f1": 0.11642608620135142
+      },
+      "extra_trees": {
+        "accuracy": 0.24626006904487918,
+        "macro_f1": 0.08779736729299475
+      }
+    },
+    "far": {
+      "majority": {
+        "accuracy": 0.2443421557345608,
+        "macro_f1": 0.056103575832305796
+      },
+      "logit": {
+        "accuracy": 0.2474108170310702,
+        "macro_f1": 0.19295291207883108
+      },
+      "extra_trees": {
+        "accuracy": 0.24510932105868816,
+        "macro_f1": 0.1646985533824716
+      }
+    }
+  },
+  "overall_accuracy": {
+    "majority": 0.38230405319012917,
+    "logit": 0.36120700677662704,
+    "extra_trees": 0.3711801559902826
+  }
+}
