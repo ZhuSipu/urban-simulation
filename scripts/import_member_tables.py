@@ -50,26 +50,12 @@ def sample_folds():
     return result.rename(columns={"序号": "respondent_id"})
 
 
-def neighborhood_answers():
-    book = FIRST_IMPORT / "街区赛道_Batch01_答案.xlsx"
-    with pd.ExcelFile(book) as xls:
-        options = xls.parse("核对", header=3, usecols="B:C", nrows=6).set_index("序号")["选项"]
-        answers = xls.parse("答案", header=3, usecols="B:F", nrows=30).rename(columns={"题号": "QID"})
-    if answers["QID"].tolist() != list(range(1, 31)):
-        raise ValueError("街区答案的题号不完整。")
-    for column in ("第一处", "第二处"):
-        if not answers[column + "序号"].map(options).equals(answers[column]):
-            raise ValueError(f"{column}的文字和选项序号不对应。")
-    return answers
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT / "local/import")
     args = parser.parse_args()
     tables = destination_tables()
     tables["validation/样本与七折"] = sample_folds()
-    tables["neighborhood/Batch01_v3"] = neighborhood_answers()
     with pd.ExcelFile(FIRST_IMPORT / "read_data/二元组合统计.xlsx") as xls:
         tables["validation/二元组合信号"] = xls.parse("信号清单")
     for name, table in tables.items():
