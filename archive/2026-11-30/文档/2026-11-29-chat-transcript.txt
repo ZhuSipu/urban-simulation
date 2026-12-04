@@ -1,0 +1,127 @@
+分析城市推演建模数据特征
+2026-11-29 22:18:28
+================================================================
+
+You
+we now decide to start the work from three different parts, add more representation of destinations (POIs) ,characteristics of tsinghua students, and wash the data offered by the teacher, and i gonna continue with the former 2 parts, for me, i once mentioned to you that i wanna analyze both the percentage and the number of different kinds of shops in a specific mall, and besides shopping malls, there are also some other places like parks or tourism places or commercial area or even wangjing, which i think most of the students go there for internships, all these destinations mentioned as options in 0-5km, 5-10km, >10km questions need more representations/ characteristics. let's do some brainstorm
+
+Codex
+I’d build your two parts around one question: **What does each place offer, and which students are likely to value it?** That lets you compare a mall, a park, and an entire district without pretending that the number of shops means the same thing in all three.
+
+For your team’s actual prediction task, you’re trying to distinguish **specific destinations within each distance band**. The near/middle/far label organizes the choices, but it won’t tell you why someone picks Wudaokou over Yuanmingyuan. That’s where your two parts come together.
+
+### 1. Give each destination a profile
+
+Start with a few things you can describe for *every* destination: **what kind of place it is, what students might do there, how hard it is to get there, and whether they can readily use it**. Then add details that make sense for that type of place.
+
+| Destination type | Features worth collecting | Example |
+|---|---|---|
+| **A mall with a clear boundary** | Number and share of food, daily necessities, specialty retail, and entertainment venues. Separately flag distinctive draws such as a cinema, skating rink, or specialty supermarket. | 清河万象汇, 西直门凯德Mall, 圣熙8号 |
+| **A park or scenic site** | Main activities, such as running, walking, sightseeing, or hiking. Add entry fee, reservations, and usable entrances where relevant. | 奥林匹克森林公园 and 香山 may both be green spaces, but they support different kinds of outings. |
+| **A historic or cultural area** | Museums, landmarks, street food, evening activity, and whether a visit requires tickets or planning. | 故宫, 南锣鼓巷, and 什刹海 offer different experiences even if you put them in the same broad cultural category. |
+| **A commercial or mixed district** | A few distinct hubs, plus evidence of shopping, food, offices, and other activities. Define the area before counting anything. | 五道口, 中关村, 国贸, 望京. One mall gives you a useful reference point, but it represents only part of a district. |
+| **A campus or office complex** | Public access, services visitors can actually use, and the main reason someone might go. | 北京大学 and 融科资讯中心. A facility inside a building doesn’t automatically count as an attraction students can access. |
+
+**Keep both the shop count and the percentage.** Suppose Mall A has 20 food outlets out of 40, while Mall B has 50 out of 200. A is more food-oriented (**50% vs. 25%**), but B offers more places to eat (**50 vs. 20**). Both facts matter. I’d also add a simple `has_cinema` or `has_ice_rink` flag. One rink might matter more to a student’s choice than ten extra clothing stores.
+
+Before counting, write one sentence that defines the denominator. For example: *“We count customer-facing venues listed inside the mall boundary, one per branch, using the best directory we can verify for the survey period.”* Put delivery-only warehouses, offices, and car parks outside that denominator. For a park, shop composition can be **not applicable**. For a mall whose directory you haven’t found, it’s **unknown**. Those two cases should stay distinct from a verified zero.
+
+### 2. Describe the students in ways that connect to the destinations
+
+The most interesting features are often **pairs**: a student characteristic and a place characteristic that might matter to that student. You don’t need to decide their weights yourself. First write down the relationship you expect, then see whether the data supports it.
+
+| Student characteristic | Pair it with | Question you can test |
+|---|---|---|
+| Workday and rest-day leisure time | Travel time and type of outing | Are students who report less leisure time more likely to choose easy-to-reach places? |
+| Reported monthly spending bracket | Fare and destination price level, if you can measure it consistently | Is fare more strongly associated with choice for students in lower spending brackets? |
+| Bicycle or e-bike access | Whether cycling is a practical way to reach the destination | Do students with access to a bike choose destinations that are easier to reach by bike? |
+| Reported share of exercise done off campus | Parks and sports facilities | Are students who already exercise off campus more likely to name a park or sports destination? |
+| Reported daily time spent on internships or paid work | Office concentration or employment-oriented destinations | Are students who report more internship or work time more likely to name office-heavy districts? |
+
+**Wangjing is a good example of a hypothesis to keep.** Give the place a feature such as **“office presence”**, based on a rule you also apply to Guomao, Zhongguancun, and other districts. Then test whether Wangjing shows up more often among students who report internship or work time. If it does, you’ve found an association worth discussing. The questionnaire doesn’t link a specific Wangjing visit to an internship, so you still can’t say most students went there for work. You could also find that Wangjing appeals to different students for different reasons. That would be an interesting result in itself.
+
+One practical check before handing your student features to the modeling teammate: **could you calculate the same feature for a new student in the teacher’s batch, before seeing their destination answer?** Monthly spending and bike access are good candidates if those fields are provided. A rating like *“how attractive is the place you already named?”* may be useful for understanding the historical survey, but can give away information the team won’t have when making predictions.
+
+### What I’d actually build first
+
+1. **Create one destination table with 23 rows**, one for each named option. Start with `destination_name`, `distance_band`, `place_type`, `boundary_or_reference_point`, `possible_activities`, `access_notes`, and `source_year`. Join it to the starter POI list by the exact survey name.
+2. **Pilot your counting rules on five contrasting places**: 清河万象汇 for a mall, 奥林匹克森林公园 for a park, 故宫 for a cultural site, 五道口 for a commercial area, and 望京 for a mixed district. If a feature only makes sense for one type, give it its own column or a separate facility table. The point of the pilot is to catch bad definitions before you count hundreds of shops.
+3. **Hand off a short list of student fields**: monthly spending, workday and rest-day leisure time, bike/e-bike access, off-campus exercise share, and internship/work time. Mark which ones are available in the prediction batches. Ask the modeling teammate to try one pair first, such as **off-campus exercise share × park destination**, and see whether it improves prediction on held-out students.
+
+Your shop-counting idea is worth pursuing. The most valuable part of your contribution will be defining **what makes each place worth a trip**. The counts then give the team a way to test that idea.
+
+================================================================
+2026-11-29 23:10:16
+================================================================
+
+You
+Annotation 1 on “Student characteristic”
+there's huge amount of  students in tsinghua doing their social media, so they might go some specific place to find some topic for their accounts, like coffee shop for self study? different kind of sport experiencing which is not available nearby campus or in campus, i may also offer you a  access to check which kind of sports are available in campus
+
+Annotation 2 on “A historic or cultural area”
+tsinghua students they also might go there only for photographing and selfie bulabula
+
+Annotation 3 on “Destination type”
+i think there's a platform called 数位观察can help to distinguish the business mode of certain destination
+
+Annotation 4 on “offices”
+if it possible, try to find the companies related to students of certain major, and also the possibility of their having an internship in these companies, for example, an undergraduate of low grade may have no time and you also can check their answer in the questionnaire for how much time they spent on study and internship
+
+Annotation 5 on “北京大学”
+peking university is totally available by students from tsinghua, application is no needed, only with student identity card is ok
+
+Annotation 6 on “has_ice_rink”
+i'm afraid no, because the summer palace, as far as i know, can offer a large ice rink for citizens, and it's easy to go in distence, also, tsinghua has an indoor ice rink in its north gym, offering very nice discounts for students,
+
+Annotation 7 on “Workday and rest-day leisure time”
+also, i thought when the students have a leisure time is also a variable contributing to the choice of their destination and transportation method. for example, if they only have time in rushing hour? traffic hour?, they might prefer a public transportation(always metro instead of bus), and maybe some place more close to school, to if they have time at 14:00 at workday, the choice can be totally different, and the students' grade and their daily leisure time can be supporting evidence.
+
+Annotation 8 on “Bicycle or e-bike access”
+students in tsinghua have the right to ride one certain brand of shared bikes for free, and the teacher suggest us to put this economical input equal to the students have an e-bike or personal bike. he suggested us to have a coarser-grained analysis  and overlook the former economical input of purchasing personal vehicles, but i strongly thought that might have some connections with students' consuming levels
+
+Annotation 9 on “Are students who already exercise off campus more likely to name a park or sports destination?”
+maybe students with a personal mountain bike prefer cycling to olympics park
+
+Annotation 10 on “so you still can’t say”
+we need to be more bare in assumptions and hypothesis
+
+Annotation 11 on “Create one destination table with 23 rows”
+yes, do this
+
+Codex (progress update)
+I’ll create the 23-row destination table and use your notes to add features the team can investigate. I’ll also check 数位观察, the PKU access rule, and campus sports options so the table distinguishes verified facts from hypotheses.
+
+Codex (progress update)
+I’m using the spreadsheet skill to build the destination table. Two checks already affect how I’ll label the features: Tsinghua and PKU’s published reciprocal access policy began in 2024, and Tsinghua’s own ice rink changes how we should interpret a rink at an off-campus mall.
+
+You
+after you finish, prepare all the notes and work we discuss tonight and update them on the github group, and put them in the file folder i circled in the screenshoot
+[Attachment: codex-clipboard-f703359b-bb03-483d-beb2-dccc44f285d4.png]
+
+Codex (progress update)
+I’ll put tonight’s feature table and research notes in the circled `文档` folder on GitHub. The notes will cover the ideas in your annotations, with the questionnaire checks and source links the group needs to review them.
+
+Codex
+I pushed tonight’s research notes and the **23-destination feature table** to the circled [GitHub `文档` folder](https://github.com/ZhuSipu/urban-simulation/tree/main/%E6%96%87%E6%A1%A3) and verified [commit `70c774e`](https://github.com/ZhuSipu/urban-simulation/commit/70c774e35057eea18bff56c3c53265a59938b971). I also added both files to the folder’s README.
+
+- [Annotation 11] **The table covers all 23 named options**: 8 near, 9 middle, and 6 far. Each row has the survey name, a proposed boundary or route reference point, possible activities, and what still needs checking. [Download the CSV](<C:/Users/LEGION/Documents/Codex/2026-10-22/aa-a/outputs/目的地特征表_23个地点.csv>)
+- [Annotation 3] **数位观察 is a promising source for mall composition.** I found it listed as a commercial data resource, but couldn’t access the platform to verify the store lists or historical snapshots. The table has separate columns for **counts and shares**. Those cells are blank pending a dated directory. [University resource directory](https://sc.liaodongu.edu.cn/static/uploads/res/compattach/202411/20241126160603_1033.pdf)
+
+Your comments led to three useful checks on the student side.
+
+- [Annotation 4] **Internship and work:** In the cleaned sample, **3.7%** of first- and second-year undergraduates reported at least three hours of internship or work on a typical workday, versus **8.6%** of third- through fifth-year undergraduates. The two groups chose Wangjing in the far-distance question **6.5%** and **9.0%** of the time. That’s enough to justify checking whether the pattern still holds among students with similar study time and in similar departments. I added the [Meituan Research Institute in Wangjing](https://s3plus.meituan.net/v1/mss_531b5a3906864f438395a28a5baec011/official-website/f2c4d248-dd06-4e83-8b89-002a22b895c2) as an employer lead. To measure how well a role matches a student, we’d need the posting’s eligible fields of study, year of study, required days on-site, and actual workplace. The survey can’t tell us anyone’s chance of getting that internship.
+- [Annotation 8] **E-bike ownership and spending:** **5.4%** of students in the ¥1,000–2,000 monthly spending bracket reported owning an e-bike, compared with **37.7%** of the smaller group above ¥5,000. Your instinct was worth checking. Keep **ownership** as a student feature while leaving the **purchase cost** out of the trip calculation. In the simplified scenario, eligible free shared-bike trips and trips by privately owned bikes can use the same direct fare assumption. The school handbook describes a Meituan ride-card offer; its eligibility and coverage during the 2023 survey still need checking. [Tsinghua campus handbook](https://is.tsinghua.edu.cn/guojixueshengxuezhexiaoyuanshenghuoshoucezhongwenban.pdf)
+- [Annotation 9] **Cycling to Olympic Forest Park:** Of the **702** students who named 奥林匹克森林公园, **114** reported a bicycle as their main way of getting there. We can check whether bicycle owners and students who exercise off campus are more likely to make that trip by bike. The standard survey option doesn’t identify mountain bikes, and the transport question measures **getting to the park**.
+
+I also updated how the notes describe the destinations and scenarios.
+
+- [Annotation 1] **Content creation, café study, and sports** are three useful possible activities. For café study, look for seats, sockets, quiet, and whether longer stays are welcome. For sports, compare what’s available on campus with what an off-campus venue offers in practice. The public campus guide gives us a first list; a shareable venue list or booking page would help confirm which facilities students can actually use and when. [Tsinghua sports guide](https://qzc.tsinghua.edu.cn/info/1038/7533.htm)
+- [Annotation 2] **Photography deserves its own destination feature.** I added taking photos and finding material for posts as possible activities at scenic sites and commercial streets. You can record viewpoints, architecture, public space, and relevant access or photography rules. The survey doesn’t tell us how many students went for selfies or to create content.
+- [Annotation 5] **PKU access:** For a current scenario, use the reciprocal student entry rule rather than the general tourist booking rule. The published arrangement began **January 1, 2024**, after the survey. Entry to the campus and access to facilities inside it should be recorded separately. [Tsinghua’s reciprocal access announcement](https://www.tsinghua.edu.cn/info/1182/109144.htm)
+- [Annotation 6] **A rink by itself tells us very little.** The useful feature is what the rink offers compared with the campus or another nearby option: price, timing, type of skating, and season. Tsinghua’s guide lists a student price for North Gym, but the school announced its full opening in **December 2023**. The Summer Palace rink is seasonal. Neither should automatically be treated as an available substitute during the **May–July 2023** survey. [North Gym announcement](https://www.thsports.tsinghua.edu.cn/zhxw/56.htm) · [Summer Palace ice rink](https://gygl.beijing.gov.cn/xxgk/xxgk_ywdt/202601/t20260126_4465736.html)
+- [Annotation 7] **When students are free may matter as much as how much free time they have.** Compare the same destinations from Tsinghua’s Main Building at **14:00 on a weekday** and at **evening rush hour**. Include walking, waiting, and transfers so the metro and bus can compete fairly. Grade and daily leisure hours give context, but the questionnaire can’t tell us which student actually left at either time.
+- [Annotation 10] **Be direct about the hypotheses.** “Students who report more internship or work time are more likely to name office-heavy districts” is a clear, testable claim. In the notes, each idea says what we observed, what we assumed, and what evidence would let us test it. That makes it easier for the team to pursue bold ideas without baking them into the data as facts.
+
+================================================================
+
+
