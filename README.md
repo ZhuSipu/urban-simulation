@@ -14,6 +14,8 @@
 | 类别频次和三档地点分布 | [类别取值字典](data/类别取值字典.csv) · [休闲目的地分布](data/休闲目的地分布.csv) |
 | 本轮训练表与批次测试表 | [训练表](outputs/model_inputs/train.csv) · [Batch 01](outputs/model_inputs/Batch1_Q_Out.csv) · [Batch 02](outputs/model_inputs/Batch2_Q_Out.csv) · [生成脚本](scripts/prepare_model_inputs.py) |
 | 全部 2,633 份问卷的初始基准 | [结果](outputs/batch_baseline_20261128.json) · [复现脚本](scripts/batch_baseline.py) |
+| **实验记录 A：个体特征线（138 组配置）** | [报告](experiment/only_personal_info/REPORT.md) · [易读版](experiment/only_personal_info/REPORT_EASY.md) |
+| **实验记录 B：地点表征与选择模型线** | [实验记录](experiment/venue_representation/EXPERIMENTS.md) · [目录](experiment/venue_representation/README.md) |
 
 ## 当前进度
 
@@ -26,4 +28,7 @@ data/       历史问卷、各批次原表、整理后的数据和字典
 课程资料/   课程课件、数据说明、配图和研究备忘录
 scripts/    问卷清洗和基准复现脚本
 outputs/    基准实验和后续建模结果
+experiment/ 两条建模支线的实验记录
+  only_personal_info/    个体特征能解释多少（138 组配置）
+  venue_representation/  地点表征与人×地匹配（11 个专题）
 ~~~

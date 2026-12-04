@@ -1,0 +1,5772 @@
+{
+ "五道口": {
+  "target": "q38",
+  "name": "五道口",
+  "amap_name": "五道口购物中心",
+  "location": "116.339336,39.991922",
+  "type": "购物服务;商场;购物中心",
+  "typecode": "060101",
+  "rating": 4.8,
+  "keytag": "商场",
+  "business_area": "五道口",
+  "act_study_500": {
+   "count": 74,
+   "total": 77,
+   "capped": true,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.52
+  },
+  "act_social_500": {
+   "count": 46,
+   "total": 46,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.9
+  },
+  "act_leisure_500": {
+   "count": 550,
+   "total": 358,
+   "capped": false,
+   "n_cost": 448,
+   "cost": {
+    "n": 448,
+    "med": 60.0,
+    "mean": 108.5,
+    "p25": 28.0,
+    "p75": 95.0,
+    "hi_share": 0.219
+   },
+   "cost_by_type": {
+    "08": {
+     "n": 126,
+     "med": 97.0,
+     "mean": 240.3,
+     "p25": 67.0,
+     "p75": 153.0,
+     "hi_share": 0.452
+    },
+    "05": {
+     "n": 319,
+     "med": 37.0,
+     "mean": 56.7,
+     "p25": 24.0,
+     "p75": 81.0,
+     "hi_share": 0.125
+    },
+    "07": null,
+    "11": null,
+    "06": null
+   },
+   "rating_mean": 4.01
+  },
+  "act_intern_500": {
+   "count": 46,
+   "total": 47,
+   "capped": true,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.93
+  },
+  "act_family_500": {
+   "count": 170,
+   "total": 218,
+   "capped": true,
+   "n_cost": 17,
+   "cost": {
+    "n": 17,
+    "med": 105.0,
+    "mean": 297.9,
+    "p25": 72.0,
+    "p75": 150.0,
+    "hi_share": 0.529
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 14,
+     "med": 118.0,
+     "mean": 344.8,
+     "p25": 75.0,
+     "p75": 190.0,
+     "hi_share": 0.571
+    },
+    "05": null,
+    "09": null,
+    "07": null
+   },
+   "rating_mean": 3.75
+  },
+  "outing_500": {
+   "count": 892,
+   "total": 584,
+   "capped": false,
+   "n_cost": 447,
+   "cost": {
+    "n": 447,
+    "med": 66.0,
+    "mean": 112.5,
+    "p25": 28.0,
+    "p75": 99.0,
+    "hi_share": 0.246
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 307,
+     "med": 38.0,
+     "mean": 58.3,
+     "p25": 25.0,
+     "p75": 82.0,
+     "hi_share": 0.134
+    },
+    "08": {
+     "n": 116,
+     "med": 98.0,
+     "mean": 254.6,
+     "p25": 68.0,
+     "p75": 157.0,
+     "hi_share": 0.483
+    },
+    "06": {
+     "n": 20,
+     "med": 105.0,
+     "mean": 123.3,
+     "p25": 80.0,
+     "p75": 134.0,
+     "hi_share": 0.55
+    },
+    "14": null,
+    "07": null,
+    "11": null
+   },
+   "rating_mean": 3.86
+  },
+  "act_study_1000": {
+   "count": 628,
+   "total": 391,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.44
+  },
+  "act_social_1000": {
+   "count": 113,
+   "total": 113,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.9
+  },
+  "act_leisure_1000": {
+   "count": 1122,
+   "total": 600,
+   "capped": false,
+   "n_cost": 838,
+   "cost": {
+    "n": 838,
+    "med": 44.0,
+    "mean": 105.1,
+    "p25": 25.0,
+    "p75": 90.0,
+    "hi_share": 0.202
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 663,
+     "med": 33.0,
+     "mean": 55.7,
+     "p25": 22.0,
+     "p75": 78.0,
+     "hi_share": 0.133
+    },
+    "08": {
+     "n": 171,
+     "med": 96.0,
+     "mean": 296.7,
+     "p25": 61.0,
+     "p75": 157.0,
+     "hi_share": 0.462
+    },
+    "07": null,
+    "11": null,
+    "06": null
+   },
+   "rating_mean": 3.92
+  },
+  "act_intern_1000": {
+   "count": 171,
+   "total": 172,
+   "capped": true,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.84
+  },
+  "act_family_1000": {
+   "count": 347,
+   "total": 404,
+   "capped": true,
+   "n_cost": 30,
+   "cost": {
+    "n": 30,
+    "med": 119.0,
+    "mean": 274.8,
+    "p25": 83.0,
+    "p75": 218.0,
+    "hi_share": 0.667
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 21,
+     "med": 119.0,
+     "mean": 328.7,
+     "p25": 85.0,
+     "p75": 218.0,
+     "hi_share": 0.714
+    },
+    "09": {
+     "n": 5,
+     "med": 150.0,
+     "mean": 159.4,
+     "p25": 104.0,
+     "p75": 188.0,
+     "hi_share": 0.8
+    },
+    "05": null,
+    "07": null,
+    "08": null
+   },
+   "rating_mean": 3.65
+  },
+  "outing_1000": {
+   "count": 1537,
+   "total": 600,
+   "capped": false,
+   "n_cost": 516,
+   "cost": {
+    "n": 516,
+    "med": 44.0,
+    "mean": 95.5,
+    "p25": 25.0,
+    "p75": 85.0,
+    "hi_share": 0.165
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 441,
+     "med": 40.0,
+     "mean": 55.6,
+     "p25": 23.0,
+     "p75": 80.0,
+     "hi_share": 0.127
+    },
+    "06": {
+     "n": 13,
+     "med": 105.0,
+     "mean": 161.9,
+     "p25": 75.0,
+     "p75": 130.0,
+     "hi_share": 0.538
+    },
+    "07": null,
+    "08": {
+     "n": 61,
+     "med": 70.0,
+     "mean": 365.7,
+     "p25": 41.0,
+     "p75": 154.0,
+     "hi_share": 0.344
+    }
+   },
+   "rating_mean": 3.78
+  },
+  "transit": {
+   "duration": "1620",
+   "distance": "1676",
+   "fee": "2.0"
+  }
+ },
+ "中关村": {
+  "target": "q38",
+  "name": "中关村",
+  "amap_name": "中关村广场购物中心",
+  "location": "116.312483,39.982001",
+  "type": "购物服务;商场;购物中心",
+  "typecode": "060101",
+  "rating": 4.0,
+  "keytag": "购物服务,商场,购物中心",
+  "business_area": "万泉河",
+  "act_study_500": {
+   "count": 184,
+   "total": 196,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.52
+  },
+  "act_social_500": {
+   "count": 35,
+   "total": 36,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_leisure_500": {
+   "count": 859,
+   "total": 600,
+   "capped": false,
+   "n_cost": 683,
+   "cost": {
+    "n": 683,
+    "med": 39.0,
+    "mean": 92.6,
+    "p25": 24.0,
+    "p75": 86.0,
+    "hi_share": 0.184
+   },
+   "cost_by_type": {
+    "08": {
+     "n": 99,
+     "med": 119.0,
+     "mean": 312.3,
+     "p25": 70.0,
+     "p75": 234.0,
+     "hi_share": 0.586
+    },
+    "05": {
+     "n": 582,
+     "med": 34.0,
+     "mean": 55.4,
+     "p25": 23.0,
+     "p75": 71.0,
+     "hi_share": 0.117
+    },
+    "06": null,
+    "11": null
+   },
+   "rating_mean": 3.96
+  },
+  "act_intern_500": {
+   "count": 140,
+   "total": 143,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "12": null
+   },
+   "rating_mean": 4.01
+  },
+  "act_family_500": {
+   "count": 778,
+   "total": 600,
+   "capped": false,
+   "n_cost": 48,
+   "cost": {
+    "n": 48,
+    "med": 170.0,
+    "mean": 300.4,
+    "p25": 73.0,
+    "p75": 343.0,
+    "hi_share": 0.625
+   },
+   "cost_by_type": {
+    "09": {
+     "n": 11,
+     "med": 258.0,
+     "mean": 581.0,
+     "p25": 93.0,
+     "p75": 768.0,
+     "hi_share": 0.727
+    },
+    "06": {
+     "n": 33,
+     "med": 168.0,
+     "mean": 225.2,
+     "p25": 71.0,
+     "p75": 299.0,
+     "hi_share": 0.606
+    },
+    "07": null,
+    "05": null
+   },
+   "rating_mean": 3.62
+  },
+  "outing_500": {
+   "count": 1934,
+   "total": 600,
+   "capped": false,
+   "n_cost": 765,
+   "cost": {
+    "n": 765,
+    "med": 42.0,
+    "mean": 99.0,
+    "p25": 25.0,
+    "p75": 93.0,
+    "hi_share": 0.212
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 610,
+     "med": 34.0,
+     "mean": 55.1,
+     "p25": 23.0,
+     "p75": 70.0,
+     "hi_share": 0.116
+    },
+    "14": null,
+    "08": {
+     "n": 116,
+     "med": 119.0,
+     "mean": 289.8,
+     "p25": 71.0,
+     "p75": 234.0,
+     "hi_share": 0.586
+    },
+    "06": {
+     "n": 34,
+     "med": 170.0,
+     "mean": 228.7,
+     "p25": 71.0,
+     "p75": 338.0,
+     "hi_share": 0.618
+    },
+    "07": null,
+    "11": null
+   },
+   "rating_mean": 3.76
+  },
+  "act_study_1000": {
+   "count": 731,
+   "total": 567,
+   "capped": false,
+   "n_cost": 6,
+   "cost": {
+    "n": 6,
+    "med": 95.0,
+    "mean": 109.7,
+    "p25": 70.0,
+    "p75": 123.0,
+    "hi_share": 0.333
+   },
+   "cost_by_type": {
+    "14": {
+     "n": 5,
+     "med": 78.0,
+     "mean": 112.6,
+     "p25": 70.0,
+     "p75": 123.0,
+     "hi_share": 0.4
+    },
+    "07": null
+   },
+   "rating_mean": 3.5
+  },
+  "act_social_1000": {
+   "count": 166,
+   "total": 167,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.0
+  },
+  "act_leisure_1000": {
+   "count": 1460,
+   "total": 600,
+   "capped": false,
+   "n_cost": 1115,
+   "cost": {
+    "n": 1115,
+    "med": 39.0,
+    "mean": 95.0,
+    "p25": 24.0,
+    "p75": 88.0,
+    "hi_share": 0.19
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 965,
+     "med": 34.0,
+     "mean": 55.8,
+     "p25": 23.0,
+     "p75": 73.0,
+     "hi_share": 0.128
+    },
+    "08": {
+     "n": 148,
+     "med": 132.0,
+     "mean": 351.5,
+     "p25": 70.0,
+     "p75": 253.0,
+     "hi_share": 0.595
+    },
+    "11": null,
+    "06": null
+   },
+   "rating_mean": 3.94
+  },
+  "act_intern_1000": {
+   "count": 357,
+   "total": 297,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "12": null
+   },
+   "rating_mean": 3.97
+  },
+  "act_family_1000": {
+   "count": 1184,
+   "total": 600,
+   "capped": false,
+   "n_cost": 73,
+   "cost": {
+    "n": 73,
+    "med": 168.0,
+    "mean": 355.1,
+    "p25": 73.0,
+    "p75": 346.0,
+    "hi_share": 0.671
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 47,
+     "med": 168.0,
+     "mean": 251.9,
+     "p25": 58.0,
+     "p75": 343.0,
+     "hi_share": 0.596
+    },
+    "07": {
+     "n": 5,
+     "med": 161.0,
+     "mean": 177.2,
+     "p25": 115.0,
+     "p75": 241.0,
+     "hi_share": 0.8
+    },
+    "09": {
+     "n": 20,
+     "med": 257.0,
+     "mean": 659.0,
+     "p25": 116.0,
+     "p75": 917.0,
+     "hi_share": 0.85
+    },
+    "05": null
+   },
+   "rating_mean": 3.62
+  },
+  "outing_1000": {
+   "count": 3353,
+   "total": 600,
+   "capped": false,
+   "n_cost": 1202,
+   "cost": {
+    "n": 1202,
+    "med": 41.0,
+    "mean": 100.8,
+    "p25": 25.0,
+    "p75": 91.0,
+    "hi_share": 0.207
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 989,
+     "med": 34.0,
+     "mean": 55.7,
+     "p25": 23.0,
+     "p75": 72.0,
+     "hi_share": 0.126
+    },
+    "08": {
+     "n": 152,
+     "med": 128.0,
+     "mean": 343.6,
+     "p25": 70.0,
+     "p75": 246.0,
+     "hi_share": 0.586
+    },
+    "06": {
+     "n": 48,
+     "med": 168.0,
+     "mean": 248.9,
+     "p25": 61.0,
+     "p75": 343.0,
+     "hi_share": 0.604
+    },
+    "07": {
+     "n": 6,
+     "med": 241.0,
+     "mean": 215.7,
+     "p25": 95.0,
+     "p75": 329.0,
+     "hi_share": 0.667
+    },
+    "14": {
+     "n": 6,
+     "med": 78.0,
+     "mean": 99.2,
+     "p25": 32.0,
+     "p75": 123.0,
+     "hi_share": 0.333
+    },
+    "11": null
+   },
+   "rating_mean": 3.76
+  },
+  "transit": {
+   "duration": "2519",
+   "distance": "4845",
+   "fee": "2.0"
+  }
+ },
+ "北京大学": {
+  "target": "q38",
+  "name": "北京大学",
+  "amap_name": "北京大学",
+  "location": "116.310918,39.992873",
+  "type": "科教文化服务;学校;高等院校",
+  "typecode": "141201",
+  "rating": null,
+  "keytag": "985大学",
+  "business_area": "西苑",
+  "act_study_500": {
+   "count": 176,
+   "total": 177,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.61
+  },
+  "act_social_500": {
+   "count": 6,
+   "total": 6,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_leisure_500": {
+   "count": 79,
+   "total": 114,
+   "capped": false,
+   "n_cost": 17,
+   "cost": {
+    "n": 17,
+    "med": 22.0,
+    "mean": 82.9,
+    "p25": 19.0,
+    "p75": 31.0,
+    "hi_share": 0.059
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 15,
+     "med": 21.0,
+     "mean": 29.1,
+     "p25": 14.0,
+     "p75": 31.0,
+     "hi_share": 0.0
+    },
+    "08": null,
+    "11": null
+   },
+   "rating_mean": 3.69
+  },
+  "act_intern_500": {
+   "count": 6,
+   "total": 6,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.2
+  },
+  "act_family_500": {
+   "count": 22,
+   "total": 22,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "06": null
+   },
+   "rating_mean": 3.91
+  },
+  "outing_500": {
+   "count": 364,
+   "total": 305,
+   "capped": false,
+   "n_cost": 45,
+   "cost": {
+    "n": 45,
+    "med": 22.0,
+    "mean": 80.2,
+    "p25": 19.0,
+    "p75": 55.0,
+    "hi_share": 0.133
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 39,
+     "med": 22.0,
+     "mean": 64.6,
+     "p25": 18.0,
+     "p75": 70.0,
+     "hi_share": 0.128
+    },
+    "14": null,
+    "06": null,
+    "08": null
+   },
+   "rating_mean": 3.69
+  },
+  "act_study_1000": {
+   "count": 414,
+   "total": 324,
+   "capped": false,
+   "n_cost": 4,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.28
+  },
+  "act_social_1000": {
+   "count": 75,
+   "total": 75,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.6
+  },
+  "act_leisure_1000": {
+   "count": 814,
+   "total": 357,
+   "capped": false,
+   "n_cost": 514,
+   "cost": {
+    "n": 514,
+    "med": 34.0,
+    "mean": 92.0,
+    "p25": 22.0,
+    "p75": 77.0,
+    "hi_share": 0.165
+   },
+   "cost_by_type": {
+    "08": {
+     "n": 61,
+     "med": 108.0,
+     "mean": 384.1,
+     "p25": 63.0,
+     "p75": 270.0,
+     "hi_share": 0.557
+    },
+    "05": {
+     "n": 451,
+     "med": 31.0,
+     "mean": 52.8,
+     "p25": 21.0,
+     "p75": 66.0,
+     "hi_share": 0.113
+    },
+    "11": null
+   },
+   "rating_mean": 3.83
+  },
+  "act_intern_1000": {
+   "count": 70,
+   "total": 70,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "12": null
+   },
+   "rating_mean": 3.67
+  },
+  "act_family_1000": {
+   "count": 130,
+   "total": 139,
+   "capped": false,
+   "n_cost": 3,
+   "cost": null,
+   "cost_by_type": {
+    "06": null,
+    "09": null
+   },
+   "rating_mean": 3.79
+  },
+  "outing_1000": {
+   "count": 1999,
+   "total": 600,
+   "capped": false,
+   "n_cost": 623,
+   "cost": {
+    "n": 623,
+    "med": 35.0,
+    "mean": 95.8,
+    "p25": 23.0,
+    "p75": 80.0,
+    "hi_share": 0.172
+   },
+   "cost_by_type": {
+    "08": {
+     "n": 71,
+     "med": 104.0,
+     "mean": 371.5,
+     "p25": 60.0,
+     "p75": 254.0,
+     "hi_share": 0.521
+    },
+    "05": {
+     "n": 522,
+     "med": 32.0,
+     "mean": 54.9,
+     "p25": 22.0,
+     "p75": 68.0,
+     "hi_share": 0.115
+    },
+    "07": null,
+    "06": {
+     "n": 21,
+     "med": 87.0,
+     "mean": 188.6,
+     "p25": 40.0,
+     "p75": 182.0,
+     "hi_share": 0.429
+    },
+    "11": null,
+    "14": {
+     "n": 5,
+     "med": 54.0,
+     "mean": 51.2,
+     "p25": 32.0,
+     "p75": 70.0,
+     "hi_share": 0.0
+    }
+   },
+   "rating_mean": 3.7
+  },
+  "transit": {
+   "duration": "2715",
+   "distance": "3791",
+   "fee": "3.0"
+  }
+ },
+ "圆明园": {
+  "target": "q38",
+  "name": "圆明园",
+  "amap_name": "圆明园-福海景区",
+  "location": "116.304268,40.009345",
+  "type": "风景名胜;风景名胜;风景名胜",
+  "typecode": "110200",
+  "rating": 4.4,
+  "keytag": "景区",
+  "business_area": [],
+  "act_study_500": {
+   "count": 0,
+   "total": 0,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_social_500": {
+   "count": 0,
+   "total": 0,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_leisure_500": {
+   "count": 62,
+   "total": 71,
+   "capped": false,
+   "n_cost": 4,
+   "cost": null,
+   "cost_by_type": {
+    "05": null
+   },
+   "rating_mean": 3.4
+  },
+  "act_intern_500": {
+   "count": 0,
+   "total": 0,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_family_500": {
+   "count": 0,
+   "total": 0,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "outing_500": {
+   "count": 62,
+   "total": 71,
+   "capped": false,
+   "n_cost": 4,
+   "cost": null,
+   "cost_by_type": {
+    "05": null
+   },
+   "rating_mean": 3.4
+  },
+  "act_study_1000": {
+   "count": 13,
+   "total": 13,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.51
+  },
+  "act_social_1000": {
+   "count": 7,
+   "total": 8,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_leisure_1000": {
+   "count": 324,
+   "total": 305,
+   "capped": false,
+   "n_cost": 32,
+   "cost": {
+    "n": 32,
+    "med": 78.0,
+    "mean": 90.2,
+    "p25": 36.0,
+    "p75": 132.0,
+    "hi_share": 0.406
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 19,
+     "med": 54.0,
+     "mean": 73.8,
+     "p25": 32.0,
+     "p75": 99.0,
+     "hi_share": 0.211
+    },
+    "08": {
+     "n": 13,
+     "med": 125.0,
+     "mean": 114.2,
+     "p25": 78.0,
+     "p75": 148.0,
+     "hi_share": 0.692
+    }
+   },
+   "rating_mean": 3.47
+  },
+  "act_intern_1000": {
+   "count": 2,
+   "total": 2,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_family_1000": {
+   "count": 7,
+   "total": 7,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.84
+  },
+  "outing_1000": {
+   "count": 331,
+   "total": 321,
+   "capped": false,
+   "n_cost": 32,
+   "cost": {
+    "n": 32,
+    "med": 78.0,
+    "mean": 90.2,
+    "p25": 36.0,
+    "p75": 132.0,
+    "hi_share": 0.406
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 19,
+     "med": 54.0,
+     "mean": 73.8,
+     "p25": 32.0,
+     "p75": 99.0,
+     "hi_share": 0.211
+    },
+    "08": {
+     "n": 13,
+     "med": 125.0,
+     "mean": 114.2,
+     "p25": 78.0,
+     "p75": 148.0,
+     "hi_share": 0.692
+    }
+   },
+   "rating_mean": 3.53
+  },
+  "transit": {
+   "duration": "3895",
+   "distance": "5963",
+   "fee": "2.0"
+  }
+ },
+ "清河万象汇": {
+  "target": "q38",
+  "name": "清河万象汇",
+  "amap_name": "北京清河万象汇",
+  "location": "116.334435,40.030181",
+  "type": "购物服务;商场;购物中心",
+  "typecode": "060101",
+  "rating": 4.9,
+  "keytag": "商场",
+  "business_area": "清河",
+  "act_study_500": {
+   "count": 37,
+   "total": 37,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.64
+  },
+  "act_social_500": {
+   "count": 15,
+   "total": 15,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_leisure_500": {
+   "count": 147,
+   "total": 166,
+   "capped": false,
+   "n_cost": 104,
+   "cost": {
+    "n": 104,
+    "med": 41.0,
+    "mean": 69.2,
+    "p25": 27.0,
+    "p75": 108.0,
+    "hi_share": 0.269
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 94,
+     "med": 37.0,
+     "mean": 62.6,
+     "p25": 26.0,
+     "p75": 98.0,
+     "hi_share": 0.245
+    },
+    "08": {
+     "n": 8,
+     "med": 145.0,
+     "mean": 153.4,
+     "p25": 92.0,
+     "p75": 266.0,
+     "hi_share": 0.625
+    },
+    "06": null
+   },
+   "rating_mean": 3.84
+  },
+  "act_intern_500": {
+   "count": 18,
+   "total": 18,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.6
+  },
+  "act_family_500": {
+   "count": 160,
+   "total": 299,
+   "capped": true,
+   "n_cost": 12,
+   "cost": {
+    "n": 12,
+    "med": 118.0,
+    "mean": 444.8,
+    "p25": 78.0,
+    "p75": 541.0,
+    "hi_share": 0.583
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 7,
+     "med": 289.0,
+     "mean": 696.0,
+     "p25": 62.0,
+     "p75": 542.0,
+     "hi_share": 0.714
+    },
+    "05": null,
+    "09": null,
+    "07": null
+   },
+   "rating_mean": 3.74
+  },
+  "outing_500": {
+   "count": 220,
+   "total": 456,
+   "capped": true,
+   "n_cost": 44,
+   "cost": {
+    "n": 44,
+    "med": 71.0,
+    "mean": 176.5,
+    "p25": 26.0,
+    "p75": 141.0,
+    "hi_share": 0.409
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 29,
+     "med": 30.0,
+     "mean": 57.1,
+     "p25": 20.0,
+     "p75": 90.0,
+     "hi_share": 0.241
+    },
+    "06": {
+     "n": 7,
+     "med": 289.0,
+     "mean": 696.0,
+     "p25": 62.0,
+     "p75": 542.0,
+     "hi_share": 0.714
+    },
+    "08": {
+     "n": 5,
+     "med": 214.0,
+     "mean": 188.4,
+     "p25": 145.0,
+     "p75": 266.0,
+     "hi_share": 0.8
+    },
+    "14": null,
+    "07": null
+   },
+   "rating_mean": 3.77
+  },
+  "act_study_1000": {
+   "count": 80,
+   "total": 84,
+   "capped": false,
+   "n_cost": 2,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.64
+  },
+  "act_social_1000": {
+   "count": 73,
+   "total": 74,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.9
+  },
+  "act_leisure_1000": {
+   "count": 226,
+   "total": 376,
+   "capped": true,
+   "n_cost": 157,
+   "cost": {
+    "n": 157,
+    "med": 33.0,
+    "mean": 144.8,
+    "p25": 21.0,
+    "p75": 71.0,
+    "hi_share": 0.146
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 135,
+     "med": 30.0,
+     "mean": 48.0,
+     "p25": 20.0,
+     "p75": 55.0,
+     "hi_share": 0.059
+    },
+    "08": {
+     "n": 22,
+     "med": 170.0,
+     "mean": 738.8,
+     "p25": 57.0,
+     "p75": 399.0,
+     "hi_share": 0.682
+    }
+   },
+   "rating_mean": 3.85
+  },
+  "act_intern_1000": {
+   "count": 68,
+   "total": 68,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.9
+  },
+  "act_family_1000": {
+   "count": 229,
+   "total": 437,
+   "capped": true,
+   "n_cost": 14,
+   "cost": {
+    "n": 14,
+    "med": 118.0,
+    "mean": 184.0,
+    "p25": 78.0,
+    "p75": 214.0,
+    "hi_share": 0.571
+   },
+   "cost_by_type": {
+    "05": null,
+    "09": {
+     "n": 7,
+     "med": 97.0,
+     "mean": 110.7,
+     "p25": 76.0,
+     "p75": 158.0,
+     "hi_share": 0.429
+    },
+    "06": null,
+    "07": null
+   },
+   "rating_mean": 3.65
+  },
+  "outing_1000": {
+   "count": 963,
+   "total": 600,
+   "capped": false,
+   "n_cost": 345,
+   "cost": {
+    "n": 345,
+    "med": 36.0,
+    "mean": 121.9,
+    "p25": 23.0,
+    "p75": 78.0,
+    "hi_share": 0.183
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 285,
+     "med": 32.0,
+     "mean": 49.6,
+     "p25": 21.0,
+     "p75": 67.0,
+     "hi_share": 0.095
+    },
+    "08": {
+     "n": 39,
+     "med": 132.0,
+     "mean": 522.2,
+     "p25": 57.0,
+     "p75": 266.0,
+     "hi_share": 0.641
+    },
+    "06": {
+     "n": 16,
+     "med": 118.0,
+     "mean": 448.4,
+     "p25": 65.0,
+     "p75": 542.0,
+     "hi_share": 0.562
+    },
+    "14": null,
+    "07": null,
+    "11": null
+   },
+   "rating_mean": 3.74
+  },
+  "transit": {
+   "duration": "3522",
+   "distance": "8170",
+   "fee": "3.0"
+  }
+ },
+ "圣熙8号": {
+  "target": "q38",
+  "name": "圣熙8号",
+  "amap_name": "新辰里(学清路店)",
+  "location": "116.354362,40.008667",
+  "type": "购物服务;商场;购物中心",
+  "typecode": "060101",
+  "rating": 4.7,
+  "keytag": "商场",
+  "business_area": "林萃",
+  "act_study_500": {
+   "count": 83,
+   "total": 90,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.33
+  },
+  "act_social_500": {
+   "count": 23,
+   "total": 23,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_leisure_500": {
+   "count": 153,
+   "total": 264,
+   "capped": true,
+   "n_cost": 100,
+   "cost": {
+    "n": 100,
+    "med": 47.0,
+    "mean": 177.6,
+    "p25": 25.0,
+    "p75": 112.0,
+    "hi_share": 0.27
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 72,
+     "med": 32.0,
+     "mean": 53.6,
+     "p25": 22.0,
+     "p75": 89.0,
+     "hi_share": 0.125
+    },
+    "08": {
+     "n": 28,
+     "med": 155.0,
+     "mean": 496.4,
+     "p25": 56.0,
+     "p75": 233.0,
+     "hi_share": 0.643
+    }
+   },
+   "rating_mean": 3.79
+  },
+  "act_intern_500": {
+   "count": 35,
+   "total": 36,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "12": null
+   },
+   "rating_mean": 4.7
+  },
+  "act_family_500": {
+   "count": 178,
+   "total": 188,
+   "capped": false,
+   "n_cost": 8,
+   "cost": {
+    "n": 8,
+    "med": 181.0,
+    "mean": 198.2,
+    "p25": 98.0,
+    "p75": 276.0,
+    "hi_share": 0.625
+   },
+   "cost_by_type": {
+    "07": null,
+    "06": null,
+    "09": null
+   },
+   "rating_mean": 3.43
+  },
+  "outing_500": {
+   "count": 529,
+   "total": 515,
+   "capped": false,
+   "n_cost": 190,
+   "cost": {
+    "n": 190,
+    "med": 47.0,
+    "mean": 148.6,
+    "p25": 25.0,
+    "p75": 95.0,
+    "hi_share": 0.226
+   },
+   "cost_by_type": {
+    "07": null,
+    "06": {
+     "n": 5,
+     "med": 193.0,
+     "mean": 217.8,
+     "p25": 37.0,
+     "p75": 276.0,
+     "hi_share": 0.6
+    },
+    "05": {
+     "n": 138,
+     "med": 31.0,
+     "mean": 48.2,
+     "p25": 20.0,
+     "p75": 70.0,
+     "hi_share": 0.08
+    },
+    "08": {
+     "n": 45,
+     "med": 136.0,
+     "mean": 447.7,
+     "p25": 56.0,
+     "p75": 220.0,
+     "hi_share": 0.622
+    }
+   },
+   "rating_mean": 3.63
+  },
+  "act_study_1000": {
+   "count": 218,
+   "total": 201,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.45
+  },
+  "act_social_1000": {
+   "count": 66,
+   "total": 67,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_leisure_1000": {
+   "count": 397,
+   "total": 466,
+   "capped": true,
+   "n_cost": 277,
+   "cost": {
+    "n": 277,
+    "med": 34.0,
+    "mean": 124.7,
+    "p25": 24.0,
+    "p75": 81.0,
+    "hi_share": 0.155
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 233,
+     "med": 31.0,
+     "mean": 47.6,
+     "p25": 22.0,
+     "p75": 66.0,
+     "hi_share": 0.086
+    },
+    "08": {
+     "n": 44,
+     "med": 118.0,
+     "mean": 533.2,
+     "p25": 46.0,
+     "p75": 220.0,
+     "hi_share": 0.523
+    }
+   },
+   "rating_mean": 3.85
+  },
+  "act_intern_1000": {
+   "count": 98,
+   "total": 99,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "12": null
+   },
+   "rating_mean": 4.2
+  },
+  "act_family_1000": {
+   "count": 254,
+   "total": 337,
+   "capped": true,
+   "n_cost": 11,
+   "cost": {
+    "n": 11,
+    "med": 130.0,
+    "mean": 157.2,
+    "p25": 67.0,
+    "p75": 255.0,
+    "hi_share": 0.636
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 6,
+     "med": 130.0,
+     "mean": 122.2,
+     "p25": 35.0,
+     "p75": 193.0,
+     "hi_share": 0.5
+    },
+    "07": null,
+    "09": null,
+    "08": null
+   },
+   "rating_mean": 3.59
+  },
+  "outing_1000": {
+   "count": 1179,
+   "total": 600,
+   "capped": false,
+   "n_cost": 436,
+   "cost": {
+    "n": 436,
+    "med": 34.0,
+    "mean": 106.4,
+    "p25": 23.0,
+    "p75": 87.0,
+    "hi_share": 0.172
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 359,
+     "med": 30.0,
+     "mean": 47.0,
+     "p25": 20.0,
+     "p75": 65.0,
+     "hi_share": 0.089
+    },
+    "08": {
+     "n": 68,
+     "med": 109.0,
+     "mean": 413.9,
+     "p25": 59.0,
+     "p75": 209.0,
+     "hi_share": 0.574
+    },
+    "06": {
+     "n": 9,
+     "med": 80.0,
+     "mean": 153.0,
+     "p25": 41.0,
+     "p75": 193.0,
+     "hi_share": 0.444
+    }
+   },
+   "rating_mean": 3.7
+  },
+  "transit": {
+   "duration": "1940",
+   "distance": "3467",
+   "fee": "2.0"
+  }
+ },
+ "上地华联": {
+  "target": "q38",
+  "name": "上地华联",
+  "amap_name": "BHG Mall上地店",
+  "location": "116.311268,40.028656",
+  "type": "购物服务;商场;购物中心",
+  "typecode": "060101",
+  "rating": 4.7,
+  "keytag": "商场",
+  "business_area": "上地",
+  "act_study_500": {
+   "count": 54,
+   "total": 54,
+   "capped": false,
+   "n_cost": 3,
+   "cost": null,
+   "cost_by_type": {
+    "08": null,
+    "14": null
+   },
+   "rating_mean": 3.59
+  },
+  "act_social_500": {
+   "count": 14,
+   "total": 14,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 2.65
+  },
+  "act_leisure_500": {
+   "count": 86,
+   "total": 205,
+   "capped": true,
+   "n_cost": 50,
+   "cost": {
+    "n": 50,
+    "med": 55.0,
+    "mean": 170.7,
+    "p25": 20.0,
+    "p75": 129.0,
+    "hi_share": 0.28
+   },
+   "cost_by_type": {
+    "08": {
+     "n": 17,
+     "med": 129.0,
+     "mean": 406.7,
+     "p25": 59.0,
+     "p75": 341.0,
+     "hi_share": 0.588
+    },
+    "05": {
+     "n": 32,
+     "med": 24.0,
+     "mean": 49.3,
+     "p25": 17.0,
+     "p75": 75.0,
+     "hi_share": 0.125
+    },
+    "06": null
+   },
+   "rating_mean": 3.9
+  },
+  "act_intern_500": {
+   "count": 35,
+   "total": 35,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.8
+  },
+  "act_family_500": {
+   "count": 124,
+   "total": 139,
+   "capped": false,
+   "n_cost": 8,
+   "cost": {
+    "n": 8,
+    "med": 156.0,
+    "mean": 155.1,
+    "p25": 91.0,
+    "p75": 211.0,
+    "hi_share": 0.625
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 6,
+     "med": 178.0,
+     "mean": 171.0,
+     "p25": 91.0,
+     "p75": 211.0,
+     "hi_share": 0.667
+    },
+    "09": null
+   },
+   "rating_mean": 3.54
+  },
+  "outing_500": {
+   "count": 165,
+   "total": 371,
+   "capped": true,
+   "n_cost": 53,
+   "cost": {
+    "n": 53,
+    "med": 57.0,
+    "mean": 222.0,
+    "p25": 20.0,
+    "p75": 129.0,
+    "hi_share": 0.283
+   },
+   "cost_by_type": {
+    "08": {
+     "n": 17,
+     "med": 129.0,
+     "mean": 406.7,
+     "p25": 59.0,
+     "p75": 341.0,
+     "hi_share": 0.588
+    },
+    "05": {
+     "n": 32,
+     "med": 24.0,
+     "mean": 49.3,
+     "p25": 17.0,
+     "p75": 75.0,
+     "hi_share": 0.125
+    },
+    "06": null,
+    "14": null
+   },
+   "rating_mean": 3.78
+  },
+  "act_study_1000": {
+   "count": 184,
+   "total": 186,
+   "capped": false,
+   "n_cost": 3,
+   "cost": null,
+   "cost_by_type": {
+    "08": null,
+    "14": null
+   },
+   "rating_mean": 3.54
+  },
+  "act_social_1000": {
+   "count": 45,
+   "total": 45,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.45
+  },
+  "act_leisure_1000": {
+   "count": 374,
+   "total": 469,
+   "capped": true,
+   "n_cost": 244,
+   "cost": {
+    "n": 244,
+    "med": 34.0,
+    "mean": 98.6,
+    "p25": 22.0,
+    "p75": 74.0,
+    "hi_share": 0.176
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 181,
+     "med": 28.0,
+     "mean": 52.6,
+     "p25": 20.0,
+     "p75": 46.0,
+     "hi_share": 0.066
+    },
+    "08": {
+     "n": 61,
+     "med": 102.0,
+     "mean": 237.0,
+     "p25": 46.0,
+     "p75": 211.0,
+     "hi_share": 0.508
+    },
+    "06": null,
+    "11": null
+   },
+   "rating_mean": 3.9
+  },
+  "act_intern_1000": {
+   "count": 94,
+   "total": 94,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.35
+  },
+  "act_family_1000": {
+   "count": 229,
+   "total": 279,
+   "capped": true,
+   "n_cost": 14,
+   "cost": {
+    "n": 14,
+    "med": 156.0,
+    "mean": 324.9,
+    "p25": 84.0,
+    "p75": 197.0,
+    "hi_share": 0.571
+   },
+   "cost_by_type": {
+    "09": {
+     "n": 6,
+     "med": 156.0,
+     "mean": 515.5,
+     "p25": 59.0,
+     "p75": 181.0,
+     "hi_share": 0.5
+    },
+    "06": {
+     "n": 7,
+     "med": 106.0,
+     "mean": 180.3,
+     "p25": 91.0,
+     "p75": 233.0,
+     "hi_share": 0.571
+    },
+    "07": null
+   },
+   "rating_mean": 3.52
+  },
+  "outing_1000": {
+   "count": 855,
+   "total": 600,
+   "capped": false,
+   "n_cost": 318,
+   "cost": {
+    "n": 318,
+    "med": 37.0,
+    "mean": 110.6,
+    "p25": 23.0,
+    "p75": 81.0,
+    "hi_share": 0.192
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 240,
+     "med": 29.0,
+     "mean": 52.5,
+     "p25": 21.0,
+     "p75": 51.0,
+     "hi_share": 0.079
+    },
+    "08": {
+     "n": 65,
+     "med": 108.0,
+     "mean": 271.0,
+     "p25": 46.0,
+     "p75": 238.0,
+     "hi_share": 0.523
+    },
+    "06": {
+     "n": 9,
+     "med": 106.0,
+     "mean": 175.3,
+     "p25": 99.0,
+     "p75": 211.0,
+     "hi_share": 0.667
+    },
+    "14": null,
+    "11": null,
+    "07": null
+   },
+   "rating_mean": 3.72
+  },
+  "transit": {
+   "duration": "2879",
+   "distance": "7397",
+   "fee": "3.0"
+  }
+ },
+ "融科资讯中心": {
+  "target": "q38",
+  "name": "融科资讯中心",
+  "amap_name": "融科资讯中心",
+  "location": "116.326178,39.984098",
+  "type": "商务住宅;楼宇;商务写字楼",
+  "typecode": "120201",
+  "rating": null,
+  "keytag": "写字楼",
+  "business_area": "中关村",
+  "act_study_500": {
+   "count": 84,
+   "total": 84,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.55
+  },
+  "act_social_500": {
+   "count": 36,
+   "total": 36,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_leisure_500": {
+   "count": 140,
+   "total": 151,
+   "capped": false,
+   "n_cost": 98,
+   "cost": {
+    "n": 98,
+    "med": 44.0,
+    "mean": 131.4,
+    "p25": 26.0,
+    "p75": 99.0,
+    "hi_share": 0.235
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 90,
+     "med": 39.0,
+     "mean": 72.3,
+     "p25": 26.0,
+     "p75": 93.0,
+     "hi_share": 0.2
+    },
+    "08": {
+     "n": 8,
+     "med": 258.0,
+     "mean": 796.9,
+     "p25": 87.0,
+     "p75": 1147.0,
+     "hi_share": 0.625
+    }
+   },
+   "rating_mean": 3.9
+  },
+  "act_intern_500": {
+   "count": 50,
+   "total": 50,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.1
+  },
+  "act_family_500": {
+   "count": 62,
+   "total": 67,
+   "capped": false,
+   "n_cost": 3,
+   "cost": null,
+   "cost_by_type": {
+    "06": null,
+    "09": null
+   },
+   "rating_mean": 3.62
+  },
+  "outing_500": {
+   "count": 292,
+   "total": 285,
+   "capped": false,
+   "n_cost": 83,
+   "cost": {
+    "n": 83,
+    "med": 35.0,
+    "mean": 123.9,
+    "p25": 24.0,
+    "p75": 88.0,
+    "hi_share": 0.205
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 72,
+     "med": 32.0,
+     "mean": 49.9,
+     "p25": 24.0,
+     "p75": 78.0,
+     "hi_share": 0.139
+    },
+    "06": null,
+    "08": {
+     "n": 7,
+     "med": 258.0,
+     "mean": 902.3,
+     "p25": 87.0,
+     "p75": 1147.0,
+     "hi_share": 0.714
+    },
+    "14": null
+   },
+   "rating_mean": 3.67
+  },
+  "act_study_1000": {
+   "count": 710,
+   "total": 368,
+   "capped": false,
+   "n_cost": 5,
+   "cost": {
+    "n": 5,
+    "med": 96.0,
+    "mean": 119.2,
+    "p25": 78.0,
+    "p75": 120.0,
+    "hi_share": 0.4
+   },
+   "cost_by_type": {
+    "14": {
+     "n": 5,
+     "med": 96.0,
+     "mean": 119.2,
+     "p25": 78.0,
+     "p75": 120.0,
+     "hi_share": 0.4
+    }
+   },
+   "rating_mean": 3.54
+  },
+  "act_social_1000": {
+   "count": 133,
+   "total": 133,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.43
+  },
+  "act_leisure_1000": {
+   "count": 1823,
+   "total": 600,
+   "capped": false,
+   "n_cost": 1422,
+   "cost": {
+    "n": 1422,
+    "med": 41.0,
+    "mean": 107.7,
+    "p25": 25.0,
+    "p75": 90.0,
+    "hi_share": 0.2
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 1166,
+     "med": 34.0,
+     "mean": 54.1,
+     "p25": 23.0,
+     "p75": 74.0,
+     "hi_share": 0.127
+    },
+    "08": {
+     "n": 252,
+     "med": 108.0,
+     "mean": 356.2,
+     "p25": 68.0,
+     "p75": 197.0,
+     "hi_share": 0.536
+    },
+    "06": null,
+    "11": null,
+    "07": null
+   },
+   "rating_mean": 3.95
+  },
+  "act_intern_1000": {
+   "count": 305,
+   "total": 204,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.04
+  },
+  "act_family_1000": {
+   "count": 1157,
+   "total": 549,
+   "capped": false,
+   "n_cost": 78,
+   "cost": {
+    "n": 78,
+    "med": 118.0,
+    "mean": 282.9,
+    "p25": 72.0,
+    "p75": 258.0,
+    "hi_share": 0.615
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 55,
+     "med": 118.0,
+     "mean": 231.9,
+     "p25": 71.0,
+     "p75": 259.0,
+     "hi_share": 0.582
+    },
+    "07": null,
+    "09": {
+     "n": 16,
+     "med": 224.0,
+     "mean": 550.1,
+     "p25": 116.0,
+     "p75": 500.0,
+     "hi_share": 0.875
+    },
+    "05": null,
+    "08": null
+   },
+   "rating_mean": 3.66
+  },
+  "outing_1000": {
+   "count": 3831,
+   "total": 600,
+   "capped": false,
+   "n_cost": 1507,
+   "cost": {
+    "n": 1507,
+    "med": 43.0,
+    "mean": 111.2,
+    "p25": 25.0,
+    "p75": 93.0,
+    "hi_share": 0.215
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 1189,
+     "med": 34.0,
+     "mean": 53.9,
+     "p25": 23.0,
+     "p75": 75.0,
+     "hi_share": 0.127
+    },
+    "08": {
+     "n": 246,
+     "med": 111.0,
+     "mean": 362.4,
+     "p25": 70.0,
+     "p75": 196.0,
+     "hi_share": 0.549
+    },
+    "06": {
+     "n": 60,
+     "med": 116.0,
+     "mean": 219.6,
+     "p25": 71.0,
+     "p75": 219.0,
+     "hi_share": 0.567
+    },
+    "07": null,
+    "14": {
+     "n": 7,
+     "med": 78.0,
+     "mean": 102.9,
+     "p25": 54.0,
+     "p75": 120.0,
+     "hi_share": 0.286
+    },
+    "11": null
+   },
+   "rating_mean": 3.79
+  },
+  "transit": {
+   "duration": "2398",
+   "distance": "5523",
+   "fee": "2.0"
+  }
+ },
+ "奥林匹克森林公园": {
+  "target": "q39",
+  "name": "奥林匹克森林公园",
+  "amap_name": "奥林匹克公园中心区",
+  "location": "116.392451,40.000039",
+  "type": "风景名胜;公园广场;公园",
+  "typecode": "110101",
+  "rating": 4.6,
+  "keytag": "景区",
+  "business_area": "北辰",
+  "act_study_500": {
+   "count": 33,
+   "total": 35,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 4.05
+  },
+  "act_social_500": {
+   "count": 0,
+   "total": 0,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_leisure_500": {
+   "count": 255,
+   "total": 253,
+   "capped": false,
+   "n_cost": 198,
+   "cost": {
+    "n": 198,
+    "med": 58.0,
+    "mean": 76.3,
+    "p25": 30.0,
+    "p75": 100.0,
+    "hi_share": 0.247
+   },
+   "cost_by_type": {
+    "08": {
+     "n": 29,
+     "med": 105.0,
+     "mean": 111.1,
+     "p25": 82.0,
+     "p75": 138.0,
+     "hi_share": 0.552
+    },
+    "05": {
+     "n": 168,
+     "med": 49.0,
+     "mean": 69.5,
+     "p25": 26.0,
+     "p75": 86.0,
+     "hi_share": 0.19
+    },
+    "06": null
+   },
+   "rating_mean": 4.01
+  },
+  "act_intern_500": {
+   "count": 12,
+   "total": 12,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_family_500": {
+   "count": 155,
+   "total": 169,
+   "capped": false,
+   "n_cost": 4,
+   "cost": null,
+   "cost_by_type": {
+    "06": null,
+    "07": null
+   },
+   "rating_mean": 3.69
+  },
+  "outing_500": {
+   "count": 523,
+   "total": 450,
+   "capped": false,
+   "n_cost": 241,
+   "cost": {
+    "n": 241,
+    "med": 49.0,
+    "mean": 72.0,
+    "p25": 29.0,
+    "p75": 94.0,
+    "hi_share": 0.224
+   },
+   "cost_by_type": {
+    "08": {
+     "n": 31,
+     "med": 102.0,
+     "mean": 107.2,
+     "p25": 69.0,
+     "p75": 138.0,
+     "hi_share": 0.516
+    },
+    "05": {
+     "n": 203,
+     "med": 38.0,
+     "mean": 63.2,
+     "p25": 26.0,
+     "p75": 79.0,
+     "hi_share": 0.158
+    },
+    "14": null,
+    "07": null,
+    "06": null
+   },
+   "rating_mean": 3.87
+  },
+  "act_study_1000": {
+   "count": 112,
+   "total": 115,
+   "capped": false,
+   "n_cost": 2,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.91
+  },
+  "act_social_1000": {
+   "count": 18,
+   "total": 18,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.4
+  },
+  "act_leisure_1000": {
+   "count": 750,
+   "total": 598,
+   "capped": false,
+   "n_cost": 531,
+   "cost": {
+    "n": 531,
+    "med": 50.0,
+    "mean": 121.7,
+    "p25": 29.0,
+    "p75": 105.0,
+    "hi_share": 0.262
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 460,
+     "med": 43.0,
+     "mean": 80.3,
+     "p25": 27.0,
+     "p75": 94.0,
+     "hi_share": 0.217
+    },
+    "08": {
+     "n": 68,
+     "med": 111.0,
+     "mean": 402.8,
+     "p25": 65.0,
+     "p75": 170.0,
+     "hi_share": 0.559
+    },
+    "12": null,
+    "06": null,
+    "11": null
+   },
+   "rating_mean": 3.95
+  },
+  "act_intern_1000": {
+   "count": 58,
+   "total": 58,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 2.7
+  },
+  "act_family_1000": {
+   "count": 362,
+   "total": 327,
+   "capped": false,
+   "n_cost": 15,
+   "cost": {
+    "n": 15,
+    "med": 145.0,
+    "mean": 315.0,
+    "p25": 78.0,
+    "p75": 207.0,
+    "hi_share": 0.667
+   },
+   "cost_by_type": {
+    "09": null,
+    "06": {
+     "n": 11,
+     "med": 109.0,
+     "mean": 367.5,
+     "p25": 51.0,
+     "p75": 307.0,
+     "hi_share": 0.545
+    },
+    "07": null
+   },
+   "rating_mean": 3.65
+  },
+  "outing_1000": {
+   "count": 1669,
+   "total": 600,
+   "capped": false,
+   "n_cost": 688,
+   "cost": {
+    "n": 688,
+    "med": 51.0,
+    "mean": 131.5,
+    "p25": 28.0,
+    "p75": 106.0,
+    "hi_share": 0.275
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 565,
+     "med": 41.0,
+     "mean": 74.9,
+     "p25": 26.0,
+     "p75": 90.0,
+     "hi_share": 0.204
+    },
+    "14": {
+     "n": 5,
+     "med": 204.0,
+     "mean": 771.6,
+     "p25": 202.0,
+     "p75": 306.0,
+     "hi_share": 1.0
+    },
+    "08": {
+     "n": 90,
+     "med": 111.0,
+     "mean": 419.1,
+     "p25": 58.0,
+     "p75": 192.0,
+     "hi_share": 0.567
+    },
+    "06": {
+     "n": 24,
+     "med": 135.0,
+     "mean": 258.0,
+     "p25": 78.0,
+     "p75": 239.0,
+     "hi_share": 0.667
+    },
+    "12": null,
+    "07": null,
+    "11": null
+   },
+   "rating_mean": 3.81
+  },
+  "transit": {
+   "duration": "2469",
+   "distance": "6221",
+   "fee": "3.0"
+  }
+ },
+ "颐和园": {
+  "target": "q39",
+  "name": "颐和园",
+  "amap_name": "颐和园-智慧海",
+  "location": "116.273933,39.999631",
+  "type": "风景名胜;风景名胜相关;旅游景点",
+  "typecode": "110000",
+  "rating": 4.0,
+  "keytag": "古建筑",
+  "business_area": "颐和园",
+  "act_study_500": {
+   "count": 4,
+   "total": 4,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.23
+  },
+  "act_social_500": {
+   "count": 0,
+   "total": 0,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_leisure_500": {
+   "count": 155,
+   "total": 240,
+   "capped": true,
+   "n_cost": 13,
+   "cost": {
+    "n": 13,
+    "med": 50.0,
+    "mean": 98.2,
+    "p25": 38.0,
+    "p75": 128.0,
+    "hi_share": 0.462
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 13,
+     "med": 50.0,
+     "mean": 98.2,
+     "p25": 38.0,
+     "p75": 128.0,
+     "hi_share": 0.462
+    }
+   },
+   "rating_mean": 3.59
+  },
+  "act_intern_500": {
+   "count": 2,
+   "total": 3,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_family_500": {
+   "count": 9,
+   "total": 9,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.51
+  },
+  "outing_500": {
+   "count": 177,
+   "total": 250,
+   "capped": true,
+   "n_cost": 14,
+   "cost": {
+    "n": 14,
+    "med": 104.0,
+    "mean": 100.0,
+    "p25": 38.0,
+    "p75": 128.0,
+    "hi_share": 0.5
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 13,
+     "med": 50.0,
+     "mean": 98.2,
+     "p25": 38.0,
+     "p75": 128.0,
+     "hi_share": 0.462
+    },
+    "06": null
+   },
+   "rating_mean": 3.6
+  },
+  "act_study_1000": {
+   "count": 29,
+   "total": 29,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.33
+  },
+  "act_social_1000": {
+   "count": 18,
+   "total": 18,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_leisure_1000": {
+   "count": 256,
+   "total": 374,
+   "capped": true,
+   "n_cost": 37,
+   "cost": {
+    "n": 37,
+    "med": 56.0,
+    "mean": 134.2,
+    "p25": 38.0,
+    "p75": 159.0,
+    "hi_share": 0.324
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 34,
+     "med": 56.0,
+     "mean": 126.6,
+     "p25": 38.0,
+     "p75": 128.0,
+     "hi_share": 0.294
+    },
+    "08": null
+   },
+   "rating_mean": 3.65
+  },
+  "act_intern_1000": {
+   "count": 8,
+   "total": 10,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_family_1000": {
+   "count": 25,
+   "total": 27,
+   "capped": false,
+   "n_cost": 3,
+   "cost": null,
+   "cost_by_type": {
+    "06": null,
+    "05": null
+   },
+   "rating_mean": 3.77
+  },
+  "outing_1000": {
+   "count": 326,
+   "total": 423,
+   "capped": true,
+   "n_cost": 39,
+   "cost": {
+    "n": 39,
+    "med": 58.0,
+    "mean": 141.5,
+    "p25": 38.0,
+    "p75": 188.0,
+    "hi_share": 0.359
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 34,
+     "med": 56.0,
+     "mean": 126.6,
+     "p25": 38.0,
+     "p75": 128.0,
+     "hi_share": 0.294
+    },
+    "08": null,
+    "06": null
+   },
+   "rating_mean": 3.64
+  },
+  "transit": {
+   "duration": "3574",
+   "distance": "5772",
+   "fee": "3.0"
+  }
+ },
+ "西直门凯德Mall": {
+  "target": "q39",
+  "name": "西直门凯德Mall",
+  "amap_name": "凯德MALL(西直门店)",
+  "location": "116.352869,39.941597",
+  "type": "购物服务;商场;购物中心",
+  "typecode": "060101",
+  "rating": 4.8,
+  "keytag": "商场",
+  "business_area": "展览路",
+  "act_study_500": {
+   "count": 94,
+   "total": 96,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.52
+  },
+  "act_social_500": {
+   "count": 42,
+   "total": 42,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.8
+  },
+  "act_leisure_500": {
+   "count": 186,
+   "total": 296,
+   "capped": true,
+   "n_cost": 136,
+   "cost": {
+    "n": 136,
+    "med": 46.0,
+    "mean": 109.4,
+    "p25": 26.0,
+    "p75": 92.0,
+    "hi_share": 0.213
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 107,
+     "med": 34.0,
+     "mean": 48.2,
+     "p25": 25.0,
+     "p75": 67.0,
+     "hi_share": 0.103
+    },
+    "08": {
+     "n": 28,
+     "med": 117.0,
+     "mean": 339.0,
+     "p25": 73.0,
+     "p75": 249.0,
+     "hi_share": 0.607
+    },
+    "11": null
+   },
+   "rating_mean": 3.88
+  },
+  "act_intern_500": {
+   "count": 58,
+   "total": 59,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.0
+  },
+  "act_family_500": {
+   "count": 186,
+   "total": 273,
+   "capped": true,
+   "n_cost": 8,
+   "cost": {
+    "n": 8,
+    "med": 349.0,
+    "mean": 626.4,
+    "p25": 147.0,
+    "p75": 465.0,
+    "hi_share": 0.875
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 5,
+     "med": 349.0,
+     "mean": 862.0,
+     "p25": 199.0,
+     "p75": 373.0,
+     "hi_share": 1.0
+    },
+    "09": null,
+    "08": null
+   },
+   "rating_mean": 3.64
+  },
+  "outing_500": {
+   "count": 400,
+   "total": 581,
+   "capped": true,
+   "n_cost": 142,
+   "cost": {
+    "n": 142,
+    "med": 48.0,
+    "mean": 137.5,
+    "p25": 27.0,
+    "p75": 97.0,
+    "hi_share": 0.246
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 107,
+     "med": 34.0,
+     "mean": 48.2,
+     "p25": 25.0,
+     "p75": 67.0,
+     "hi_share": 0.103
+    },
+    "06": {
+     "n": 5,
+     "med": 349.0,
+     "mean": 862.0,
+     "p25": 199.0,
+     "p75": 373.0,
+     "hi_share": 1.0
+    },
+    "08": {
+     "n": 28,
+     "med": 117.0,
+     "mean": 339.0,
+     "p25": 73.0,
+     "p75": 249.0,
+     "hi_share": 0.607
+    },
+    "14": null,
+    "11": null
+   },
+   "rating_mean": 3.7
+  },
+  "act_study_1000": {
+   "count": 352,
+   "total": 247,
+   "capped": false,
+   "n_cost": 3,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.4
+  },
+  "act_social_1000": {
+   "count": 181,
+   "total": 181,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.67
+  },
+  "act_leisure_1000": {
+   "count": 922,
+   "total": 600,
+   "capped": false,
+   "n_cost": 626,
+   "cost": {
+    "n": 626,
+    "med": 42.0,
+    "mean": 103.9,
+    "p25": 25.0,
+    "p75": 87.0,
+    "hi_share": 0.181
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 542,
+     "med": 36.0,
+     "mean": 53.2,
+     "p25": 24.0,
+     "p75": 73.0,
+     "hi_share": 0.114
+    },
+    "08": {
+     "n": 80,
+     "med": 127.0,
+     "mean": 445.0,
+     "p25": 83.0,
+     "p75": 263.0,
+     "hi_share": 0.6
+    },
+    "06": null,
+    "07": null,
+    "11": null,
+    "12": null
+   },
+   "rating_mean": 3.86
+  },
+  "act_intern_1000": {
+   "count": 282,
+   "total": 203,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "12": null
+   },
+   "rating_mean": 4.25
+  },
+  "act_family_1000": {
+   "count": 536,
+   "total": 582,
+   "capped": true,
+   "n_cost": 24,
+   "cost": {
+    "n": 24,
+    "med": 167.0,
+    "mean": 331.6,
+    "p25": 84.0,
+    "p75": 349.0,
+    "hi_share": 0.583
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 14,
+     "med": 199.0,
+     "mean": 383.2,
+     "p25": 47.0,
+     "p75": 296.0,
+     "hi_share": 0.5
+    },
+    "09": {
+     "n": 7,
+     "med": 167.0,
+     "mean": 275.7,
+     "p25": 143.0,
+     "p75": 465.0,
+     "hi_share": 0.857
+    },
+    "07": null,
+    "08": null
+   },
+   "rating_mean": 3.62
+  },
+  "outing_1000": {
+   "count": 1920,
+   "total": 600,
+   "capped": false,
+   "n_cost": 689,
+   "cost": {
+    "n": 689,
+    "med": 45.0,
+    "mean": 116.7,
+    "p25": 25.0,
+    "p75": 88.0,
+    "hi_share": 0.205
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 567,
+     "med": 36.0,
+     "mean": 52.9,
+     "p25": 24.0,
+     "p75": 74.0,
+     "hi_share": 0.123
+    },
+    "06": {
+     "n": 23,
+     "med": 126.0,
+     "mean": 282.3,
+     "p25": 34.0,
+     "p75": 280.0,
+     "hi_share": 0.522
+    },
+    "08": {
+     "n": 91,
+     "med": 124.0,
+     "mean": 461.6,
+     "p25": 79.0,
+     "p75": 297.0,
+     "hi_share": 0.582
+    },
+    "07": null,
+    "14": null,
+    "11": null,
+    "12": null
+   },
+   "rating_mean": 3.72
+  },
+  "transit": {
+   "duration": "2463",
+   "distance": "7644",
+   "fee": "3.0"
+  }
+ },
+ "南锣鼓巷": {
+  "target": "q39",
+  "name": "南锣鼓巷",
+  "amap_name": "南锣鼓巷",
+  "location": "116.402394,39.937182",
+  "type": "风景名胜;风景名胜;风景名胜",
+  "typecode": "110200",
+  "rating": 4.8,
+  "keytag": "文物古迹",
+  "business_area": "安定门",
+  "act_study_500": {
+   "count": 45,
+   "total": 47,
+   "capped": false,
+   "n_cost": 3,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.4
+  },
+  "act_social_500": {
+   "count": 32,
+   "total": 32,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 1.4
+  },
+  "act_leisure_500": {
+   "count": 702,
+   "total": 423,
+   "capped": false,
+   "n_cost": 502,
+   "cost": {
+    "n": 502,
+    "med": 47.0,
+    "mean": 80.6,
+    "p25": 26.0,
+    "p75": 84.0,
+    "hi_share": 0.159
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 444,
+     "med": 42.0,
+     "mean": 57.0,
+     "p25": 24.0,
+     "p75": 73.0,
+     "hi_share": 0.122
+    },
+    "08": {
+     "n": 55,
+     "med": 94.0,
+     "mean": 259.2,
+     "p25": 64.0,
+     "p75": 129.0,
+     "hi_share": 0.418
+    },
+    "10": null,
+    "11": null
+   },
+   "rating_mean": 3.9
+  },
+  "act_intern_500": {
+   "count": 66,
+   "total": 66,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "12": null
+   },
+   "rating_mean": 3.6
+  },
+  "act_family_500": {
+   "count": 332,
+   "total": 211,
+   "capped": false,
+   "n_cost": 13,
+   "cost": {
+    "n": 13,
+    "med": 81.0,
+    "mean": 316.6,
+    "p25": 36.0,
+    "p75": 132.0,
+    "hi_share": 0.385
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 11,
+     "med": 81.0,
+     "mean": 102.1,
+     "p25": 34.0,
+     "p75": 132.0,
+     "hi_share": 0.364
+    },
+    "08": null,
+    "05": null
+   },
+   "rating_mean": 3.67
+  },
+  "outing_500": {
+   "count": 1139,
+   "total": 600,
+   "capped": false,
+   "n_cost": 525,
+   "cost": {
+    "n": 525,
+    "med": 47.0,
+    "mean": 84.2,
+    "p25": 26.0,
+    "p75": 84.0,
+    "hi_share": 0.17
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 450,
+     "med": 41.0,
+     "mean": 56.6,
+     "p25": 24.0,
+     "p75": 73.0,
+     "hi_share": 0.12
+    },
+    "06": {
+     "n": 13,
+     "med": 99.0,
+     "mean": 234.3,
+     "p25": 36.0,
+     "p75": 132.0,
+     "hi_share": 0.462
+    },
+    "08": {
+     "n": 56,
+     "med": 95.0,
+     "mean": 256.9,
+     "p25": 66.0,
+     "p75": 131.0,
+     "hi_share": 0.429
+    },
+    "14": null,
+    "10": null,
+    "11": null
+   },
+   "rating_mean": 3.81
+  },
+  "act_study_1000": {
+   "count": 146,
+   "total": 151,
+   "capped": false,
+   "n_cost": 3,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.47
+  },
+  "act_social_1000": {
+   "count": 160,
+   "total": 160,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 2.93
+  },
+  "act_leisure_1000": {
+   "count": 1955,
+   "total": 600,
+   "capped": false,
+   "n_cost": 1237,
+   "cost": {
+    "n": 1237,
+    "med": 55.0,
+    "mean": 83.7,
+    "p25": 30.0,
+    "p75": 96.0,
+    "hi_share": 0.23
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 1044,
+     "med": 46.0,
+     "mean": 69.8,
+     "p25": 27.0,
+     "p75": 85.0,
+     "hi_share": 0.179
+    },
+    "08": {
+     "n": 185,
+     "med": 101.0,
+     "mean": 158.8,
+     "p25": 80.0,
+     "p75": 134.0,
+     "hi_share": 0.508
+    },
+    "11": null,
+    "06": null,
+    "10": null
+   },
+   "rating_mean": 3.91
+  },
+  "act_intern_1000": {
+   "count": 341,
+   "total": 242,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "12": null
+   },
+   "rating_mean": 3.21
+  },
+  "act_family_1000": {
+   "count": 900,
+   "total": 600,
+   "capped": false,
+   "n_cost": 45,
+   "cost": {
+    "n": 45,
+    "med": 61.0,
+    "mean": 189.7,
+    "p25": 47.0,
+    "p75": 124.0,
+    "hi_share": 0.356
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 37,
+     "med": 61.0,
+     "mean": 137.0,
+     "p25": 44.0,
+     "p75": 124.0,
+     "hi_share": 0.378
+    },
+    "08": null,
+    "05": {
+     "n": 5,
+     "med": 55.0,
+     "mean": 57.2,
+     "p25": 53.0,
+     "p75": 61.0,
+     "hi_share": 0.0
+    },
+    "09": null
+   },
+   "rating_mean": 3.7
+  },
+  "outing_1000": {
+   "count": 3484,
+   "total": 600,
+   "capped": false,
+   "n_cost": 1478,
+   "cost": {
+    "n": 1478,
+    "med": 55.0,
+    "mean": 84.3,
+    "p25": 30.0,
+    "p75": 97.0,
+    "hi_share": 0.234
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 1214,
+     "med": 47.0,
+     "mean": 69.5,
+     "p25": 28.0,
+     "p75": 85.0,
+     "hi_share": 0.178
+    },
+    "14": {
+     "n": 7,
+     "med": 162.0,
+     "mean": 239.6,
+     "p25": 82.0,
+     "p75": 169.0,
+     "hi_share": 0.714
+    },
+    "08": {
+     "n": 202,
+     "med": 102.0,
+     "mean": 155.8,
+     "p25": 77.0,
+     "p75": 135.0,
+     "hi_share": 0.515
+    },
+    "06": {
+     "n": 50,
+     "med": 58.0,
+     "mean": 121.4,
+     "p25": 40.0,
+     "p75": 124.0,
+     "hi_share": 0.36
+    },
+    "11": null,
+    "10": null
+   },
+   "rating_mean": 3.83
+  },
+  "transit": {
+   "duration": "4061",
+   "distance": "14852",
+   "fee": "5.0"
+  }
+ },
+ "什刹海": {
+  "target": "q39",
+  "name": "什刹海",
+  "amap_name": "什刹海西海湿地公园",
+  "location": "116.374248,39.948043",
+  "type": "风景名胜;公园广场;公园",
+  "typecode": "110101",
+  "rating": 4.6,
+  "keytag": "湿地公园",
+  "business_area": "德胜门",
+  "act_study_500": {
+   "count": 25,
+   "total": 26,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.89
+  },
+  "act_social_500": {
+   "count": 20,
+   "total": 20,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.8
+  },
+  "act_leisure_500": {
+   "count": 164,
+   "total": 175,
+   "capped": false,
+   "n_cost": 107,
+   "cost": {
+    "n": 107,
+    "med": 41.0,
+    "mean": 67.2,
+    "p25": 26.0,
+    "p75": 73.0,
+    "hi_share": 0.15
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 94,
+     "med": 37.0,
+     "mean": 51.9,
+     "p25": 25.0,
+     "p75": 66.0,
+     "hi_share": 0.096
+    },
+    "12": null,
+    "08": {
+     "n": 12,
+     "med": 111.0,
+     "mean": 175.9,
+     "p25": 81.0,
+     "p75": 399.0,
+     "hi_share": 0.5
+    }
+   },
+   "rating_mean": 3.94
+  },
+  "act_intern_500": {
+   "count": 31,
+   "total": 31,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "12": null
+   },
+   "rating_mean": 4.1
+  },
+  "act_family_500": {
+   "count": 167,
+   "total": 171,
+   "capped": false,
+   "n_cost": 6,
+   "cost": {
+    "n": 6,
+    "med": 109.0,
+    "mean": 126.7,
+    "p25": 36.0,
+    "p75": 116.0,
+    "hi_share": 0.5
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 5,
+     "med": 57.0,
+     "mean": 67.8,
+     "p25": 36.0,
+     "p75": 109.0,
+     "hi_share": 0.4
+    },
+    "09": null
+   },
+   "rating_mean": 3.6
+  },
+  "outing_500": {
+   "count": 537,
+   "total": 337,
+   "capped": false,
+   "n_cost": 146,
+   "cost": {
+    "n": 146,
+    "med": 45.0,
+    "mean": 85.3,
+    "p25": 27.0,
+    "p75": 81.0,
+    "hi_share": 0.199
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 117,
+     "med": 38.0,
+     "mean": 58.8,
+     "p25": 25.0,
+     "p75": 68.0,
+     "hi_share": 0.12
+    },
+    "07": null,
+    "08": {
+     "n": 21,
+     "med": 102.0,
+     "mean": 228.2,
+     "p25": 75.0,
+     "p75": 156.0,
+     "hi_share": 0.524
+    },
+    "06": {
+     "n": 6,
+     "med": 109.0,
+     "mean": 84.7,
+     "p25": 36.0,
+     "p75": 116.0,
+     "hi_share": 0.5
+    },
+    "12": null
+   },
+   "rating_mean": 3.68
+  },
+  "act_study_1000": {
+   "count": 146,
+   "total": 152,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.45
+  },
+  "act_social_1000": {
+   "count": 152,
+   "total": 152,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.0
+  },
+  "act_leisure_1000": {
+   "count": 786,
+   "total": 534,
+   "capped": false,
+   "n_cost": 459,
+   "cost": {
+    "n": 459,
+    "med": 41.0,
+    "mean": 87.8,
+    "p25": 25.0,
+    "p75": 79.0,
+    "hi_share": 0.159
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 411,
+     "med": 37.0,
+     "mean": 55.9,
+     "p25": 23.0,
+     "p75": 71.0,
+     "hi_share": 0.119
+    },
+    "08": {
+     "n": 46,
+     "med": 101.0,
+     "mean": 371.3,
+     "p25": 58.0,
+     "p75": 230.0,
+     "hi_share": 0.5
+    },
+    "12": null,
+    "11": null
+   },
+   "rating_mean": 3.82
+  },
+  "act_intern_1000": {
+   "count": 175,
+   "total": 176,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "12": null
+   },
+   "rating_mean": 3.7
+  },
+  "act_family_1000": {
+   "count": 479,
+   "total": 600,
+   "capped": true,
+   "n_cost": 15,
+   "cost": {
+    "n": 15,
+    "med": 116.0,
+    "mean": 114.0,
+    "p25": 47.0,
+    "p75": 167.0,
+    "hi_share": 0.6
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 8,
+     "med": 109.0,
+     "mean": 107.4,
+     "p25": 47.0,
+     "p75": 169.0,
+     "hi_share": 0.5
+    },
+    "09": {
+     "n": 5,
+     "med": 143.0,
+     "mean": 151.4,
+     "p25": 130.0,
+     "p75": 167.0,
+     "hi_share": 1.0
+    },
+    "07": null
+   },
+   "rating_mean": 3.53
+  },
+  "outing_1000": {
+   "count": 1795,
+   "total": 600,
+   "capped": false,
+   "n_cost": 501,
+   "cost": {
+    "n": 501,
+    "med": 44.0,
+    "mean": 87.9,
+    "p25": 25.0,
+    "p75": 83.0,
+    "hi_share": 0.182
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 433,
+     "med": 40.0,
+     "mean": 58.0,
+     "p25": 23.0,
+     "p75": 73.0,
+     "hi_share": 0.141
+    },
+    "06": {
+     "n": 15,
+     "med": 47.0,
+     "mean": 75.4,
+     "p25": 32.0,
+     "p75": 109.0,
+     "hi_share": 0.267
+    },
+    "08": {
+     "n": 48,
+     "med": 101.0,
+     "mean": 360.1,
+     "p25": 65.0,
+     "p75": 230.0,
+     "hi_share": 0.5
+    },
+    "07": null,
+    "12": null,
+    "11": null,
+    "14": null
+   },
+   "rating_mean": 3.62
+  },
+  "transit": {
+   "duration": "3197",
+   "distance": "9998",
+   "fee": "4.0"
+  }
+ },
+ "香山": {
+  "target": "q39",
+  "name": "香山",
+  "amap_name": "香山公园",
+  "location": "116.195500,39.993800",
+  "type": "风景名胜;公园广场;公园",
+  "typecode": "110101",
+  "rating": null,
+  "keytag": "",
+  "business_area": "",
+  "act_study_500": {
+   "count": 10,
+   "total": 10,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.83
+  },
+  "act_social_500": {
+   "count": 7,
+   "total": 7,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_leisure_500": {
+   "count": 130,
+   "total": 167,
+   "capped": false,
+   "n_cost": 42,
+   "cost": {
+    "n": 42,
+    "med": 44.0,
+    "mean": 48.3,
+    "p25": 24.0,
+    "p75": 61.0,
+    "hi_share": 0.071
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 40,
+     "med": 44.0,
+     "mean": 47.7,
+     "p25": 24.0,
+     "p75": 62.0,
+     "hi_share": 0.075
+    },
+    "06": null,
+    "11": null
+   },
+   "rating_mean": 3.4
+  },
+  "act_intern_500": {
+   "count": 11,
+   "total": 11,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.8
+  },
+  "act_family_500": {
+   "count": 53,
+   "total": 59,
+   "capped": false,
+   "n_cost": 2,
+   "cost": null,
+   "cost_by_type": {
+    "06": null,
+    "05": null
+   },
+   "rating_mean": 3.13
+  },
+  "outing_500": {
+   "count": 235,
+   "total": 226,
+   "capped": false,
+   "n_cost": 48,
+   "cost": {
+    "n": 48,
+    "med": 44.0,
+    "mean": 47.9,
+    "p25": 23.0,
+    "p75": 61.0,
+    "hi_share": 0.083
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 45,
+     "med": 41.0,
+     "mean": 47.2,
+     "p25": 22.0,
+     "p75": 61.0,
+     "hi_share": 0.089
+    },
+    "06": null,
+    "14": null,
+    "11": null
+   },
+   "rating_mean": 3.28
+  },
+  "act_study_1000": {
+   "count": 20,
+   "total": 21,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.81
+  },
+  "act_social_1000": {
+   "count": 34,
+   "total": 35,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_leisure_1000": {
+   "count": 323,
+   "total": 362,
+   "capped": true,
+   "n_cost": 79,
+   "cost": {
+    "n": 79,
+    "med": 39.0,
+    "mean": 46.7,
+    "p25": 22.0,
+    "p75": 60.0,
+    "hi_share": 0.101
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 74,
+     "med": 36.0,
+     "mean": 44.7,
+     "p25": 21.0,
+     "p75": 58.0,
+     "hi_share": 0.081
+    },
+    "08": null,
+    "06": null,
+    "11": null
+   },
+   "rating_mean": 3.35
+  },
+  "act_intern_1000": {
+   "count": 21,
+   "total": 21,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.8
+  },
+  "act_family_1000": {
+   "count": 102,
+   "total": 114,
+   "capped": false,
+   "n_cost": 4,
+   "cost": null,
+   "cost_by_type": {
+    "06": null,
+    "05": null,
+    "09": null
+   },
+   "rating_mean": 3.19
+  },
+  "outing_1000": {
+   "count": 433,
+   "total": 478,
+   "capped": true,
+   "n_cost": 80,
+   "cost": {
+    "n": 80,
+    "med": 41.0,
+    "mean": 46.8,
+    "p25": 22.0,
+    "p75": 60.0,
+    "hi_share": 0.1
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 74,
+     "med": 36.0,
+     "mean": 44.7,
+     "p25": 21.0,
+     "p75": 58.0,
+     "hi_share": 0.081
+    },
+    "08": null,
+    "06": null,
+    "11": null,
+    "14": null
+   },
+   "rating_mean": 3.31
+  },
+  "transit": {
+   "duration": "5478",
+   "distance": "17664",
+   "fee": "7.0"
+  }
+ },
+ "知春路片区": {
+  "target": "q39",
+  "name": "知春路片区",
+  "amap_name": "知春路6号",
+  "location": "116.349428,39.976058",
+  "type": "商务住宅;住宅区;住宅小区",
+  "typecode": "120302",
+  "rating": null,
+  "keytag": "门牌地址",
+  "business_area": [],
+  "act_study_500": {
+   "count": 92,
+   "total": 95,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.17
+  },
+  "act_social_500": {
+   "count": 54,
+   "total": 54,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_leisure_500": {
+   "count": 128,
+   "total": 140,
+   "capped": false,
+   "n_cost": 101,
+   "cost": {
+    "n": 101,
+    "med": 36.0,
+    "mean": 127.1,
+    "p25": 22.0,
+    "p75": 102.0,
+    "hi_share": 0.257
+   },
+   "cost_by_type": {
+    "08": {
+     "n": 14,
+     "med": 224.0,
+     "mean": 493.1,
+     "p25": 48.0,
+     "p75": 349.0,
+     "hi_share": 0.643
+    },
+    "05": {
+     "n": 87,
+     "med": 33.0,
+     "mean": 68.1,
+     "p25": 20.0,
+     "p75": 76.0,
+     "hi_share": 0.195
+    }
+   },
+   "rating_mean": 3.97
+  },
+  "act_intern_500": {
+   "count": 44,
+   "total": 44,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_family_500": {
+   "count": 76,
+   "total": 80,
+   "capped": false,
+   "n_cost": 4,
+   "cost": null,
+   "cost_by_type": {
+    "09": null,
+    "07": null,
+    "05": null,
+    "06": null
+   },
+   "rating_mean": 3.61
+  },
+  "outing_500": {
+   "count": 324,
+   "total": 284,
+   "capped": false,
+   "n_cost": 117,
+   "cost": {
+    "n": 117,
+    "med": 40.0,
+    "mean": 146.9,
+    "p25": 22.0,
+    "p75": 102.0,
+    "hi_share": 0.256
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 98,
+     "med": 36.0,
+     "mean": 68.9,
+     "p25": 20.0,
+     "p75": 88.0,
+     "hi_share": 0.194
+    },
+    "08": {
+     "n": 15,
+     "med": 188.0,
+     "mean": 464.3,
+     "p25": 48.0,
+     "p75": 349.0,
+     "hi_share": 0.6
+    },
+    "14": null,
+    "07": null,
+    "06": null
+   },
+   "rating_mean": 3.79
+  },
+  "act_study_1000": {
+   "count": 330,
+   "total": 305,
+   "capped": false,
+   "n_cost": 2,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.31
+  },
+  "act_social_1000": {
+   "count": 112,
+   "total": 112,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.0
+  },
+  "act_leisure_1000": {
+   "count": 665,
+   "total": 435,
+   "capped": false,
+   "n_cost": 457,
+   "cost": {
+    "n": 457,
+    "med": 33.0,
+    "mean": 84.3,
+    "p25": 21.0,
+    "p75": 71.0,
+    "hi_share": 0.162
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 399,
+     "med": 30.0,
+     "mean": 50.3,
+     "p25": 20.0,
+     "p75": 62.0,
+     "hi_share": 0.118
+    },
+    "08": {
+     "n": 58,
+     "med": 99.0,
+     "mean": 318.9,
+     "p25": 46.0,
+     "p75": 188.0,
+     "hi_share": 0.466
+    }
+   },
+   "rating_mean": 3.86
+  },
+  "act_intern_1000": {
+   "count": 0,
+   "total": 0,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_family_1000": {
+   "count": 403,
+   "total": 280,
+   "capped": false,
+   "n_cost": 13,
+   "cost": {
+    "n": 13,
+    "med": 86.0,
+    "mean": 313.4,
+    "p25": 34.0,
+    "p75": 200.0,
+    "hi_share": 0.385
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 6,
+     "med": 86.0,
+     "mean": 206.5,
+     "p25": 30.0,
+     "p75": 99.0,
+     "hi_share": 0.167
+    },
+    "05": null,
+    "09": null,
+    "07": null
+   },
+   "rating_mean": 3.45
+  },
+  "outing_1000": {
+   "count": 1548,
+   "total": 600,
+   "capped": false,
+   "n_cost": 561,
+   "cost": {
+    "n": 561,
+    "med": 36.0,
+    "mean": 97.2,
+    "p25": 21.0,
+    "p75": 80.0,
+    "hi_share": 0.169
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 470,
+     "med": 31.0,
+     "mean": 50.3,
+     "p25": 20.0,
+     "p75": 63.0,
+     "hi_share": 0.113
+    },
+    "14": null,
+    "08": {
+     "n": 74,
+     "med": 95.0,
+     "mean": 316.9,
+     "p25": 46.0,
+     "p75": 213.0,
+     "hi_share": 0.459
+    },
+    "06": {
+     "n": 9,
+     "med": 86.0,
+     "mean": 164.7,
+     "p25": 30.0,
+     "p75": 99.0,
+     "hi_share": 0.222
+    },
+    "07": null
+   },
+   "rating_mean": 3.75
+  },
+  "transit": {
+   "duration": "2420",
+   "distance": "4145",
+   "fee": "3.0"
+  }
+ },
+ "苏州桥片区": {
+  "target": "q39",
+  "name": "苏州桥片区",
+  "amap_name": "苏州桥(地铁站)",
+  "location": "116.307831,39.962314",
+  "type": "交通设施服务;地铁站;地铁站",
+  "typecode": "150500",
+  "rating": null,
+  "keytag": "地铁站",
+  "business_area": [],
+  "act_study_500": {
+   "count": 75,
+   "total": 76,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.64
+  },
+  "act_social_500": {
+   "count": 48,
+   "total": 50,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.1
+  },
+  "act_leisure_500": {
+   "count": 81,
+   "total": 89,
+   "capped": false,
+   "n_cost": 60,
+   "cost": {
+    "n": 60,
+    "med": 36.0,
+    "mean": 338.6,
+    "p25": 23.0,
+    "p75": 99.0,
+    "hi_share": 0.233
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 48,
+     "med": 30.0,
+     "mean": 115.7,
+     "p25": 20.0,
+     "p75": 52.0,
+     "hi_share": 0.104
+    },
+    "08": {
+     "n": 12,
+     "med": 371.0,
+     "mean": 1230.2,
+     "p25": 188.0,
+     "p75": 2852.0,
+     "hi_share": 0.75
+    }
+   },
+   "rating_mean": 3.96
+  },
+  "act_intern_500": {
+   "count": 42,
+   "total": 42,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.9
+  },
+  "act_family_500": {
+   "count": 78,
+   "total": 86,
+   "capped": false,
+   "n_cost": 8,
+   "cost": {
+    "n": 8,
+    "med": 203.0,
+    "mean": 811.1,
+    "p25": 141.0,
+    "p75": 430.0,
+    "hi_share": 1.0
+   },
+   "cost_by_type": {
+    "09": {
+     "n": 5,
+     "med": 297.0,
+     "mean": 1196.2,
+     "p25": 141.0,
+     "p75": 430.0,
+     "hi_share": 1.0
+    },
+    "06": null,
+    "07": null
+   },
+   "rating_mean": 3.7
+  },
+  "outing_500": {
+   "count": 296,
+   "total": 224,
+   "capped": false,
+   "n_cost": 88,
+   "cost": {
+    "n": 88,
+    "med": 38.0,
+    "mean": 262.4,
+    "p25": 22.0,
+    "p75": 122.0,
+    "hi_share": 0.284
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 65,
+     "med": 29.0,
+     "mean": 98.8,
+     "p25": 19.0,
+     "p75": 60.0,
+     "hi_share": 0.108
+    },
+    "08": {
+     "n": 18,
+     "med": 278.0,
+     "mean": 889.1,
+     "p25": 188.0,
+     "p75": 802.0,
+     "hi_share": 0.778
+    },
+    "06": null,
+    "14": null,
+    "07": null
+   },
+   "rating_mean": 3.78
+  },
+  "act_study_1000": {
+   "count": 292,
+   "total": 288,
+   "capped": false,
+   "n_cost": 2,
+   "cost": null,
+   "cost_by_type": {
+    "14": null,
+    "07": null
+   },
+   "rating_mean": 3.62
+  },
+  "act_social_1000": {
+   "count": 158,
+   "total": 160,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.1
+  },
+  "act_leisure_1000": {
+   "count": 837,
+   "total": 391,
+   "capped": false,
+   "n_cost": 640,
+   "cost": {
+    "n": 640,
+    "med": 37.0,
+    "mean": 134.0,
+    "p25": 22.0,
+    "p75": 81.0,
+    "hi_share": 0.17
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 548,
+     "med": 32.0,
+     "mean": 59.5,
+     "p25": 21.0,
+     "p75": 65.0,
+     "hi_share": 0.102
+    },
+    "08": {
+     "n": 89,
+     "med": 141.0,
+     "mean": 595.7,
+     "p25": 61.0,
+     "p75": 371.0,
+     "hi_share": 0.596
+    },
+    "06": null
+   },
+   "rating_mean": 3.93
+  },
+  "act_intern_1000": {
+   "count": 137,
+   "total": 137,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.95
+  },
+  "act_family_1000": {
+   "count": 385,
+   "total": 325,
+   "capped": false,
+   "n_cost": 25,
+   "cost": {
+    "n": 25,
+    "med": 162.0,
+    "mean": 366.1,
+    "p25": 98.0,
+    "p75": 230.0,
+    "hi_share": 0.72
+   },
+   "cost_by_type": {
+    "09": {
+     "n": 11,
+     "med": 230.0,
+     "mean": 687.2,
+     "p25": 162.0,
+     "p75": 430.0,
+     "hi_share": 1.0
+    },
+    "06": {
+     "n": 11,
+     "med": 98.0,
+     "mean": 107.3,
+     "p25": 21.0,
+     "p75": 172.0,
+     "hi_share": 0.455
+    },
+    "05": null,
+    "07": null
+   },
+   "rating_mean": 3.65
+  },
+  "outing_1000": {
+   "count": 1895,
+   "total": 600,
+   "capped": false,
+   "n_cost": 690,
+   "cost": {
+    "n": 690,
+    "med": 37.0,
+    "mean": 137.2,
+    "p25": 22.0,
+    "p75": 85.0,
+    "hi_share": 0.186
+   },
+   "cost_by_type": {
+    "08": {
+     "n": 101,
+     "med": 124.0,
+     "mean": 575.6,
+     "p25": 61.0,
+     "p75": 371.0,
+     "hi_share": 0.584
+    },
+    "05": {
+     "n": 564,
+     "med": 32.0,
+     "mean": 59.1,
+     "p25": 20.0,
+     "p75": 63.0,
+     "hi_share": 0.103
+    },
+    "06": {
+     "n": 19,
+     "med": 96.0,
+     "mean": 131.5,
+     "p25": 56.0,
+     "p75": 172.0,
+     "hi_share": 0.421
+    },
+    "14": null,
+    "07": null,
+    "11": null
+   },
+   "rating_mean": 3.76
+  },
+  "transit": {
+   "duration": "3029",
+   "distance": "8590",
+   "fee": "6.0"
+  }
+ },
+ "万柳片区": {
+  "target": "q39",
+  "name": "万柳片区",
+  "amap_name": "万柳·新贵",
+  "location": "116.301426,39.967659",
+  "type": "商务住宅;楼宇;商务写字楼",
+  "typecode": "120201",
+  "rating": null,
+  "keytag": "写字楼",
+  "business_area": "万柳",
+  "act_study_500": {
+   "count": 74,
+   "total": 80,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.76
+  },
+  "act_social_500": {
+   "count": 61,
+   "total": 61,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.1
+  },
+  "act_leisure_500": {
+   "count": 110,
+   "total": 124,
+   "capped": false,
+   "n_cost": 81,
+   "cost": {
+    "n": 81,
+    "med": 35.0,
+    "mean": 167.4,
+    "p25": 23.0,
+    "p75": 92.0,
+    "hi_share": 0.222
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 68,
+     "med": 32.0,
+     "mean": 49.8,
+     "p25": 21.0,
+     "p75": 55.0,
+     "hi_share": 0.103
+    },
+    "08": {
+     "n": 13,
+     "med": 278.0,
+     "mean": 782.8,
+     "p25": 150.0,
+     "p75": 1183.0,
+     "hi_share": 0.846
+    }
+   },
+   "rating_mean": 3.97
+  },
+  "act_intern_500": {
+   "count": 42,
+   "total": 42,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_family_500": {
+   "count": 111,
+   "total": 120,
+   "capped": false,
+   "n_cost": 6,
+   "cost": {
+    "n": 6,
+    "med": 200.0,
+    "mean": 155.7,
+    "p25": 114.0,
+    "p75": 201.0,
+    "hi_share": 0.833
+   },
+   "cost_by_type": {
+    "09": null,
+    "07": null,
+    "06": null
+   },
+   "rating_mean": 3.69
+  },
+  "outing_500": {
+   "count": 354,
+   "total": 283,
+   "capped": false,
+   "n_cost": 117,
+   "cost": {
+    "n": 117,
+    "med": 35.0,
+    "mean": 131.9,
+    "p25": 21.0,
+    "p75": 85.0,
+    "hi_share": 0.197
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 97,
+     "med": 31.0,
+     "mean": 46.5,
+     "p25": 20.0,
+     "p75": 51.0,
+     "hi_share": 0.093
+    },
+    "08": {
+     "n": 17,
+     "med": 269.0,
+     "mean": 615.5,
+     "p25": 90.0,
+     "p75": 802.0,
+     "hi_share": 0.706
+    },
+    "07": null,
+    "06": null
+   },
+   "rating_mean": 3.76
+  },
+  "act_study_1000": {
+   "count": 437,
+   "total": 296,
+   "capped": false,
+   "n_cost": 3,
+   "cost": null,
+   "cost_by_type": {
+    "14": null,
+    "08": null
+   },
+   "rating_mean": 3.59
+  },
+  "act_social_1000": {
+   "count": 238,
+   "total": 209,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.12
+  },
+  "act_leisure_1000": {
+   "count": 1049,
+   "total": 520,
+   "capped": false,
+   "n_cost": 747,
+   "cost": {
+    "n": 747,
+    "med": 49.0,
+    "mean": 133.0,
+    "p25": 27.0,
+    "p75": 99.0,
+    "hi_share": 0.237
+   },
+   "cost_by_type": {
+    "08": {
+     "n": 148,
+     "med": 115.0,
+     "mean": 416.4,
+     "p25": 73.0,
+     "p75": 280.0,
+     "hi_share": 0.574
+    },
+    "05": {
+     "n": 591,
+     "med": 38.0,
+     "mean": 62.9,
+     "p25": 24.0,
+     "p75": 77.0,
+     "hi_share": 0.152
+    },
+    "19": null,
+    "11": null,
+    "06": null
+   },
+   "rating_mean": 3.88
+  },
+  "act_intern_1000": {
+   "count": 160,
+   "total": 160,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.15
+  },
+  "act_family_1000": {
+   "count": 1305,
+   "total": 506,
+   "capped": false,
+   "n_cost": 60,
+   "cost": {
+    "n": 60,
+    "med": 197.0,
+    "mean": 390.7,
+    "p25": 103.0,
+    "p75": 282.0,
+    "hi_share": 0.75
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 30,
+     "med": 125.0,
+     "mean": 225.5,
+     "p25": 59.0,
+     "p75": 200.0,
+     "hi_share": 0.6
+    },
+    "09": {
+     "n": 23,
+     "med": 254.0,
+     "mean": 669.4,
+     "p25": 155.0,
+     "p75": 364.0,
+     "hi_share": 0.957
+    },
+    "07": {
+     "n": 5,
+     "med": 202.0,
+     "mean": 214.0,
+     "p25": 201.0,
+     "p75": 241.0,
+     "hi_share": 0.8
+    },
+    "05": null
+   },
+   "rating_mean": 3.43
+  },
+  "outing_1000": {
+   "count": 1207,
+   "total": 600,
+   "capped": false,
+   "n_cost": 220,
+   "cost": {
+    "n": 220,
+    "med": 69.0,
+    "mean": 152.4,
+    "p25": 34.0,
+    "p75": 120.0,
+    "hi_share": 0.341
+   },
+   "cost_by_type": {
+    "08": {
+     "n": 41,
+     "med": 110.0,
+     "mean": 413.3,
+     "p25": 73.0,
+     "p75": 313.0,
+     "hi_share": 0.537
+    },
+    "05": {
+     "n": 155,
+     "med": 47.0,
+     "mean": 68.7,
+     "p25": 26.0,
+     "p75": 102.0,
+     "hi_share": 0.252
+    },
+    "19": null,
+    "06": {
+     "n": 19,
+     "med": 128.0,
+     "mean": 268.2,
+     "p25": 50.0,
+     "p75": 200.0,
+     "hi_share": 0.579
+    },
+    "14": null,
+    "07": null,
+    "11": null
+   },
+   "rating_mean": 3.44
+  },
+  "transit": {
+   "duration": "3098",
+   "distance": "7139",
+   "fee": "2.0"
+  }
+ },
+ "西单": {
+  "target": "q40",
+  "name": "西单",
+  "amap_name": "西单大悦城",
+  "location": "116.372960,39.910884",
+  "type": "购物服务;商场;购物中心",
+  "typecode": "060101",
+  "rating": 4.9,
+  "keytag": "商场",
+  "business_area": "西单",
+  "act_study_500": {
+   "count": 50,
+   "total": 51,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.47
+  },
+  "act_social_500": {
+   "count": 67,
+   "total": 67,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.6
+  },
+  "act_leisure_500": {
+   "count": 301,
+   "total": 554,
+   "capped": true,
+   "n_cost": 233,
+   "cost": {
+    "n": 233,
+    "med": 45.0,
+    "mean": 79.2,
+    "p25": 25.0,
+    "p75": 90.0,
+    "hi_share": 0.202
+   },
+   "cost_by_type": {
+    "08": {
+     "n": 22,
+     "med": 111.0,
+     "mean": 252.9,
+     "p25": 77.0,
+     "p75": 138.0,
+     "hi_share": 0.545
+    },
+    "05": {
+     "n": 207,
+     "med": 38.0,
+     "mean": 61.5,
+     "p25": 24.0,
+     "p75": 85.0,
+     "hi_share": 0.169
+    },
+    "07": null,
+    "11": null,
+    "06": null
+   },
+   "rating_mean": 3.93
+  },
+  "act_intern_500": {
+   "count": 66,
+   "total": 67,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 2.8
+  },
+  "act_family_500": {
+   "count": 912,
+   "total": 600,
+   "capped": false,
+   "n_cost": 22,
+   "cost": {
+    "n": 22,
+    "med": 55.0,
+    "mean": 208.9,
+    "p25": 24.0,
+    "p75": 129.0,
+    "hi_share": 0.455
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 16,
+     "med": 104.0,
+     "mean": 267.4,
+     "p25": 38.0,
+     "p75": 181.0,
+     "hi_share": 0.562
+    },
+    "09": null,
+    "05": {
+     "n": 5,
+     "med": 34.0,
+     "mean": 32.0,
+     "p25": 22.0,
+     "p75": 40.0,
+     "hi_share": 0.0
+    }
+   },
+   "rating_mean": 3.57
+  },
+  "outing_500": {
+   "count": 1396,
+   "total": 600,
+   "capped": false,
+   "n_cost": 412,
+   "cost": {
+    "n": 412,
+    "med": 51.0,
+    "mean": 92.3,
+    "p25": 28.0,
+    "p75": 98.0,
+    "hi_share": 0.233
+   },
+   "cost_by_type": {
+    "08": {
+     "n": 38,
+     "med": 113.0,
+     "mean": 278.4,
+     "p25": 83.0,
+     "p75": 200.0,
+     "hi_share": 0.605
+    },
+    "05": {
+     "n": 356,
+     "med": 43.0,
+     "mean": 64.8,
+     "p25": 26.0,
+     "p75": 89.0,
+     "hi_share": 0.18
+    },
+    "06": {
+     "n": 15,
+     "med": 104.0,
+     "mean": 283.6,
+     "p25": 38.0,
+     "p75": 181.0,
+     "hi_share": 0.6
+    },
+    "11": null,
+    "14": null,
+    "07": null
+   },
+   "rating_mean": 3.7
+  },
+  "act_study_1000": {
+   "count": 119,
+   "total": 120,
+   "capped": false,
+   "n_cost": 1,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.51
+  },
+  "act_social_1000": {
+   "count": 184,
+   "total": 184,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.02
+  },
+  "act_leisure_1000": {
+   "count": 264,
+   "total": 600,
+   "capped": true,
+   "n_cost": 191,
+   "cost": {
+    "n": 191,
+    "med": 48.0,
+    "mean": 115.2,
+    "p25": 28.0,
+    "p75": 92.0,
+    "hi_share": 0.215
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 169,
+     "med": 39.0,
+     "mean": 63.0,
+     "p25": 26.0,
+     "p75": 82.0,
+     "hi_share": 0.154
+    },
+    "08": {
+     "n": 21,
+     "med": 170.0,
+     "mean": 538.7,
+     "p25": 98.0,
+     "p75": 298.0,
+     "hi_share": 0.714
+    },
+    "06": null
+   },
+   "rating_mean": 3.95
+  },
+  "act_intern_1000": {
+   "count": 342,
+   "total": 246,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.16
+  },
+  "act_family_1000": {
+   "count": 830,
+   "total": 600,
+   "capped": false,
+   "n_cost": 27,
+   "cost": {
+    "n": 27,
+    "med": 104.0,
+    "mean": 259.7,
+    "p25": 34.0,
+    "p75": 228.0,
+    "hi_share": 0.519
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 23,
+     "med": 99.0,
+     "mean": 267.0,
+     "p25": 32.0,
+     "p75": 186.0,
+     "hi_share": 0.478
+    },
+    "09": null,
+    "05": null
+   },
+   "rating_mean": 3.56
+  },
+  "outing_1000": {
+   "count": 1900,
+   "total": 600,
+   "capped": false,
+   "n_cost": 641,
+   "cost": {
+    "n": 641,
+    "med": 55.0,
+    "mean": 140.4,
+    "p25": 29.0,
+    "p75": 122.0,
+    "hi_share": 0.315
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 531,
+     "med": 47.0,
+     "mean": 82.6,
+     "p25": 27.0,
+     "p75": 102.0,
+     "hi_share": 0.252
+    },
+    "08": {
+     "n": 77,
+     "med": 170.0,
+     "mean": 501.0,
+     "p25": 90.0,
+     "p75": 347.0,
+     "hi_share": 0.688
+    },
+    "06": {
+     "n": 27,
+     "med": 104.0,
+     "mean": 259.7,
+     "p25": 34.0,
+     "p75": 186.0,
+     "hi_share": 0.519
+    },
+    "11": null,
+    "07": null,
+    "14": null
+   },
+   "rating_mean": 3.73
+  },
+  "transit": {
+   "duration": "3578",
+   "distance": "13450",
+   "fee": "4.0"
+  }
+ },
+ "故宫": {
+  "target": "q40",
+  "name": "故宫",
+  "amap_name": "故宫博物院-午门",
+  "location": "116.397228,39.913582",
+  "type": "风景名胜;风景名胜;风景名胜",
+  "typecode": "110200",
+  "rating": 3.8,
+  "keytag": "风景名胜,风景名胜,风景名胜",
+  "business_area": [],
+  "act_study_500": {
+   "count": 6,
+   "total": 6,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.7
+  },
+  "act_social_500": {
+   "count": 1,
+   "total": 1,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_leisure_500": {
+   "count": 185,
+   "total": 357,
+   "capped": true,
+   "n_cost": 42,
+   "cost": {
+    "n": 42,
+    "med": 48.0,
+    "mean": 94.5,
+    "p25": 31.0,
+    "p75": 74.0,
+    "hi_share": 0.119
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 42,
+     "med": 48.0,
+     "mean": 94.5,
+     "p25": 31.0,
+     "p75": 74.0,
+     "hi_share": 0.119
+    }
+   },
+   "rating_mean": 3.67
+  },
+  "act_intern_500": {
+   "count": 1,
+   "total": 1,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_family_500": {
+   "count": 14,
+   "total": 14,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.57
+  },
+  "outing_500": {
+   "count": 192,
+   "total": 373,
+   "capped": true,
+   "n_cost": 41,
+   "cost": {
+    "n": 41,
+    "med": 47.0,
+    "mean": 95.9,
+    "p25": 31.0,
+    "p75": 74.0,
+    "hi_share": 0.146
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 40,
+     "med": 47.0,
+     "mean": 95.5,
+     "p25": 31.0,
+     "p75": 74.0,
+     "hi_share": 0.125
+    },
+    "06": null
+   },
+   "rating_mean": 3.77
+  },
+  "act_study_1000": {
+   "count": 46,
+   "total": 48,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.14
+  },
+  "act_social_1000": {
+   "count": 44,
+   "total": 44,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_leisure_1000": {
+   "count": 1178,
+   "total": 600,
+   "capped": false,
+   "n_cost": 579,
+   "cost": {
+    "n": 579,
+    "med": 55.0,
+    "mean": 101.5,
+    "p25": 30.0,
+    "p75": 100.0,
+    "hi_share": 0.24
+   },
+   "cost_by_type": {
+    "08": {
+     "n": 44,
+     "med": 129.0,
+     "mean": 359.1,
+     "p25": 73.0,
+     "p75": 272.0,
+     "hi_share": 0.636
+    },
+    "05": {
+     "n": 530,
+     "med": 51.0,
+     "mean": 80.5,
+     "p25": 29.0,
+     "p75": 91.0,
+     "hi_share": 0.208
+    },
+    "11": null,
+    "12": null,
+    "06": null
+   },
+   "rating_mean": 3.86
+  },
+  "act_intern_1000": {
+   "count": 45,
+   "total": 46,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.1
+  },
+  "act_family_1000": {
+   "count": 164,
+   "total": 179,
+   "capped": false,
+   "n_cost": 8,
+   "cost": {
+    "n": 8,
+    "med": 83.0,
+    "mean": 82.0,
+    "p25": 48.0,
+    "p75": 133.0,
+    "hi_share": 0.375
+   },
+   "cost_by_type": {
+    "05": null,
+    "06": null
+   },
+   "rating_mean": 3.84
+  },
+  "outing_1000": {
+   "count": 843,
+   "total": 600,
+   "capped": false,
+   "n_cost": 267,
+   "cost": {
+    "n": 267,
+    "med": 56.0,
+    "mean": 120.6,
+    "p25": 31.0,
+    "p75": 100.0,
+    "hi_share": 0.243
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 13,
+     "med": 62.0,
+     "mean": 91.8,
+     "p25": 48.0,
+     "p75": 113.0,
+     "hi_share": 0.308
+    },
+    "08": {
+     "n": 19,
+     "med": 129.0,
+     "mean": 578.2,
+     "p25": 63.0,
+     "p75": 279.0,
+     "hi_share": 0.632
+    },
+    "05": {
+     "n": 232,
+     "med": 50.0,
+     "mean": 85.4,
+     "p25": 30.0,
+     "p75": 94.0,
+     "hi_share": 0.211
+    },
+    "11": null,
+    "12": null
+   },
+   "rating_mean": 3.84
+  },
+  "transit": {
+   "duration": "5313",
+   "distance": "18222",
+   "fee": "5.0"
+  }
+ },
+ "望京": {
+  "target": "q40",
+  "name": "望京",
+  "amap_name": "望京SOHO P1区",
+  "location": "116.482489,39.996539",
+  "type": "商务住宅;楼宇;商务写字楼",
+  "typecode": "120201",
+  "rating": null,
+  "keytag": "写字楼",
+  "business_area": "望京",
+  "act_study_500": {
+   "count": 115,
+   "total": 120,
+   "capped": false,
+   "n_cost": 4,
+   "cost": null,
+   "cost_by_type": {
+    "14": null,
+    "08": null,
+    "07": null
+   },
+   "rating_mean": 3.41
+  },
+  "act_social_500": {
+   "count": 18,
+   "total": 18,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.3
+  },
+  "act_leisure_500": {
+   "count": 521,
+   "total": 460,
+   "capped": false,
+   "n_cost": 410,
+   "cost": {
+    "n": 410,
+    "med": 46.0,
+    "mean": 106.1,
+    "p25": 27.0,
+    "p75": 100.0,
+    "hi_share": 0.249
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 308,
+     "med": 36.0,
+     "mean": 55.2,
+     "p25": 24.0,
+     "p75": 75.0,
+     "hi_share": 0.149
+    },
+    "08": {
+     "n": 100,
+     "med": 113.0,
+     "mean": 263.3,
+     "p25": 67.0,
+     "p75": 210.0,
+     "hi_share": 0.55
+    },
+    "06": null,
+    "11": null
+   },
+   "rating_mean": 3.83
+  },
+  "act_intern_500": {
+   "count": 50,
+   "total": 51,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.2
+  },
+  "act_family_500": {
+   "count": 205,
+   "total": 252,
+   "capped": true,
+   "n_cost": 27,
+   "cost": {
+    "n": 27,
+    "med": 146.0,
+    "mean": 398.8,
+    "p25": 78.0,
+    "p75": 321.0,
+    "hi_share": 0.63
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 20,
+     "med": 146.0,
+     "mean": 305.1,
+     "p25": 78.0,
+     "p75": 321.0,
+     "hi_share": 0.55
+    },
+    "09": null,
+    "07": null,
+    "05": null
+   },
+   "rating_mean": 3.58
+  },
+  "outing_500": {
+   "count": 867,
+   "total": 600,
+   "capped": false,
+   "n_cost": 435,
+   "cost": {
+    "n": 435,
+    "med": 49.0,
+    "mean": 116.6,
+    "p25": 28.0,
+    "p75": 109.0,
+    "hi_share": 0.271
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 308,
+     "med": 36.0,
+     "mean": 55.2,
+     "p25": 24.0,
+     "p75": 75.0,
+     "hi_share": 0.149
+    },
+    "08": {
+     "n": 100,
+     "med": 113.0,
+     "mean": 263.3,
+     "p25": 67.0,
+     "p75": 210.0,
+     "hi_share": 0.55
+    },
+    "06": {
+     "n": 22,
+     "med": 146.0,
+     "mean": 286.5,
+     "p25": 76.0,
+     "p75": 188.0,
+     "hi_share": 0.545
+    },
+    "07": null,
+    "14": null,
+    "11": null
+   },
+   "rating_mean": 3.69
+  },
+  "act_study_1000": {
+   "count": 285,
+   "total": 266,
+   "capped": false,
+   "n_cost": 8,
+   "cost": {
+    "n": 8,
+    "med": 218.0,
+    "mean": 793.1,
+    "p25": 212.0,
+    "p75": 323.0,
+    "hi_share": 0.875
+   },
+   "cost_by_type": {
+    "14": {
+     "n": 6,
+     "med": 218.0,
+     "mean": 992.8,
+     "p25": 212.0,
+     "p75": 323.0,
+     "hi_share": 1.0
+    },
+    "07": null,
+    "08": null
+   },
+   "rating_mean": 3.55
+  },
+  "act_social_1000": {
+   "count": 45,
+   "total": 45,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.6
+  },
+  "act_leisure_1000": {
+   "count": 1725,
+   "total": 600,
+   "capped": false,
+   "n_cost": 1299,
+   "cost": {
+    "n": 1299,
+    "med": 45.0,
+    "mean": 104.5,
+    "p25": 26.0,
+    "p75": 93.0,
+    "hi_share": 0.218
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 1065,
+     "med": 37.0,
+     "mean": 58.1,
+     "p25": 24.0,
+     "p75": 75.0,
+     "hi_share": 0.135
+    },
+    "08": {
+     "n": 226,
+     "med": 120.0,
+     "mean": 321.9,
+     "p25": 73.0,
+     "p75": 220.0,
+     "hi_share": 0.588
+    },
+    "11": null,
+    "07": null,
+    "06": null
+   },
+   "rating_mean": 3.82
+  },
+  "act_intern_1000": {
+   "count": 194,
+   "total": 196,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 4.03
+  },
+  "act_family_1000": {
+   "count": 1009,
+   "total": 600,
+   "capped": false,
+   "n_cost": 71,
+   "cost": {
+    "n": 71,
+    "med": 165.0,
+    "mean": 374.7,
+    "p25": 75.0,
+    "p75": 380.0,
+    "hi_share": 0.648
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 44,
+     "med": 110.0,
+     "mean": 230.4,
+     "p25": 60.0,
+     "p75": 288.0,
+     "hi_share": 0.523
+    },
+    "09": {
+     "n": 23,
+     "med": 213.0,
+     "mean": 690.9,
+     "p25": 142.0,
+     "p75": 873.0,
+     "hi_share": 0.826
+    },
+    "07": null,
+    "05": null
+   },
+   "rating_mean": 3.52
+  },
+  "outing_1000": {
+   "count": 3153,
+   "total": 600,
+   "capped": false,
+   "n_cost": 1396,
+   "cost": {
+    "n": 1396,
+    "med": 47.0,
+    "mean": 112.3,
+    "p25": 26.0,
+    "p75": 97.0,
+    "hi_share": 0.235
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 1099,
+     "med": 37.0,
+     "mean": 58.2,
+     "p25": 24.0,
+     "p75": 75.0,
+     "hi_share": 0.136
+    },
+    "08": {
+     "n": 234,
+     "med": 120.0,
+     "mean": 320.9,
+     "p25": 74.0,
+     "p75": 227.0,
+     "hi_share": 0.598
+    },
+    "06": {
+     "n": 46,
+     "med": 102.0,
+     "mean": 201.7,
+     "p25": 42.0,
+     "p75": 203.0,
+     "hi_share": 0.5
+    },
+    "11": null,
+    "14": {
+     "n": 8,
+     "med": 218.0,
+     "mean": 825.2,
+     "p25": 150.0,
+     "p75": 695.0,
+     "hi_share": 0.875
+    },
+    "07": null,
+    "17": null
+   },
+   "rating_mean": 3.72
+  },
+  "transit": {
+   "duration": "3744",
+   "distance": "15813",
+   "fee": "5.0"
+  }
+ },
+ "国贸": {
+  "target": "q40",
+  "name": "国贸",
+  "amap_name": "国贸商城",
+  "location": "116.459288,39.910882",
+  "type": "购物服务;商场;购物中心",
+  "typecode": "060101",
+  "rating": 4.9,
+  "keytag": "商场",
+  "business_area": "国贸",
+  "act_study_500": {
+   "count": 63,
+   "total": 66,
+   "capped": false,
+   "n_cost": 2,
+   "cost": null,
+   "cost_by_type": {
+    "14": null
+   },
+   "rating_mean": 3.53
+  },
+  "act_social_500": {
+   "count": 33,
+   "total": 34,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": null
+  },
+  "act_leisure_500": {
+   "count": 654,
+   "total": 576,
+   "capped": false,
+   "n_cost": 511,
+   "cost": {
+    "n": 511,
+    "med": 54.0,
+    "mean": 147.6,
+    "p25": 29.0,
+    "p75": 138.0,
+    "hi_share": 0.344
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 432,
+     "med": 42.0,
+     "mean": 97.5,
+     "p25": 27.0,
+     "p75": 118.0,
+     "hi_share": 0.285
+    },
+    "08": {
+     "n": 74,
+     "med": 156.0,
+     "mean": 438.1,
+     "p25": 81.0,
+     "p75": 287.0,
+     "hi_share": 0.662
+    },
+    "06": null,
+    "11": null
+   },
+   "rating_mean": 3.87
+  },
+  "act_intern_500": {
+   "count": 102,
+   "total": 102,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.7
+  },
+  "act_family_500": {
+   "count": 584,
+   "total": 583,
+   "capped": false,
+   "n_cost": 37,
+   "cost": {
+    "n": 37,
+    "med": 176.0,
+    "mean": 639.8,
+    "p25": 107.0,
+    "p75": 519.0,
+    "hi_share": 0.784
+   },
+   "cost_by_type": {
+    "06": {
+     "n": 27,
+     "med": 131.0,
+     "mean": 250.8,
+     "p25": 85.0,
+     "p75": 436.0,
+     "hi_share": 0.741
+    },
+    "09": {
+     "n": 8,
+     "med": 2866.0,
+     "mean": 2066.1,
+     "p25": 265.0,
+     "p75": 3742.0,
+     "hi_share": 0.875
+    },
+    "05": null
+   },
+   "rating_mean": 3.74
+  },
+  "outing_500": {
+   "count": 1913,
+   "total": 600,
+   "capped": false,
+   "n_cost": 757,
+   "cost": {
+    "n": 757,
+    "med": 53.0,
+    "mean": 162.7,
+    "p25": 27.0,
+    "p75": 149.0,
+    "hi_share": 0.351
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 588,
+     "med": 36.0,
+     "mean": 88.5,
+     "p25": 25.0,
+     "p75": 96.0,
+     "hi_share": 0.247
+    },
+    "08": {
+     "n": 125,
+     "med": 161.0,
+     "mean": 433.2,
+     "p25": 92.0,
+     "p75": 325.0,
+     "hi_share": 0.696
+    },
+    "06": {
+     "n": 37,
+     "med": 176.0,
+     "mean": 324.8,
+     "p25": 105.0,
+     "p75": 367.0,
+     "hi_share": 0.757
+    },
+    "07": null,
+    "14": null,
+    "11": null
+   },
+   "rating_mean": 3.75
+  },
+  "act_study_1000": {
+   "count": 517,
+   "total": 397,
+   "capped": false,
+   "n_cost": 6,
+   "cost": {
+    "n": 6,
+    "med": 224.0,
+    "mean": 263.3,
+    "p25": 152.0,
+    "p75": 324.0,
+    "hi_share": 0.833
+   },
+   "cost_by_type": {
+    "08": null,
+    "14": {
+     "n": 5,
+     "med": 165.0,
+     "mean": 251.2,
+     "p25": 152.0,
+     "p75": 224.0,
+     "hi_share": 0.8
+    }
+   },
+   "rating_mean": 3.64
+  },
+  "act_social_1000": {
+   "count": 117,
+   "total": 118,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.63
+  },
+  "act_leisure_1000": {
+   "count": 2379,
+   "total": 600,
+   "capped": false,
+   "n_cost": 1802,
+   "cost": {
+    "n": 1802,
+    "med": 50.0,
+    "mean": 153.4,
+    "p25": 27.0,
+    "p75": 120.0,
+    "hi_share": 0.295
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 1466,
+     "med": 39.0,
+     "mean": 87.5,
+     "p25": 25.0,
+     "p75": 88.0,
+     "hi_share": 0.211
+    },
+    "08": {
+     "n": 324,
+     "med": 145.0,
+     "mean": 449.5,
+     "p25": 81.0,
+     "p75": 278.0,
+     "hi_share": 0.648
+    },
+    "07": null,
+    "06": {
+     "n": 7,
+     "med": 157.0,
+     "mean": 201.1,
+     "p25": 111.0,
+     "p75": 315.0,
+     "hi_share": 0.857
+    },
+    "11": null
+   },
+   "rating_mean": 3.81
+  },
+  "act_intern_1000": {
+   "count": 429,
+   "total": 323,
+   "capped": false,
+   "n_cost": 0,
+   "cost": null,
+   "cost_by_type": {},
+   "rating_mean": 3.84
+  },
+  "act_family_1000": {
+   "count": 1885,
+   "total": 600,
+   "capped": false,
+   "n_cost": 131,
+   "cost": {
+    "n": 131,
+    "med": 209.0,
+    "mean": 541.3,
+    "p25": 121.0,
+    "p75": 437.0,
+    "hi_share": 0.809
+   },
+   "cost_by_type": {
+    "09": {
+     "n": 41,
+     "med": 256.0,
+     "mean": 892.2,
+     "p25": 159.0,
+     "p75": 960.0,
+     "hi_share": 0.927
+    },
+    "06": {
+     "n": 82,
+     "med": 176.0,
+     "mean": 372.0,
+     "p25": 99.0,
+     "p75": 367.0,
+     "hi_share": 0.732
+    },
+    "07": {
+     "n": 5,
+     "med": 235.0,
+     "mean": 665.2,
+     "p25": 146.0,
+     "p75": 437.0,
+     "hi_share": 1.0
+    },
+    "05": null
+   },
+   "rating_mean": 3.62
+  },
+  "outing_1000": {
+   "count": 4653,
+   "total": 600,
+   "capped": false,
+   "n_cost": 1971,
+   "cost": {
+    "n": 1971,
+    "med": 55.0,
+    "mean": 169.0,
+    "p25": 28.0,
+    "p75": 133.0,
+    "hi_share": 0.323
+   },
+   "cost_by_type": {
+    "05": {
+     "n": 1528,
+     "med": 40.0,
+     "mean": 88.8,
+     "p25": 26.0,
+     "p75": 90.0,
+     "hi_share": 0.219
+    },
+    "08": {
+     "n": 339,
+     "med": 146.0,
+     "mean": 453.3,
+     "p25": 82.0,
+     "p75": 300.0,
+     "hi_share": 0.661
+    },
+    "06": {
+     "n": 84,
+     "med": 176.0,
+     "mean": 364.0,
+     "p25": 98.0,
+     "p75": 367.0,
+     "hi_share": 0.702
+    },
+    "07": {
+     "n": 5,
+     "med": 235.0,
+     "mean": 764.2,
+     "p25": 169.0,
+     "p75": 884.0,
+     "hi_share": 1.0
+    },
+    "14": {
+     "n": 10,
+     "med": 334.0,
+     "mean": 839.5,
+     "p25": 165.0,
+     "p75": 674.0,
+     "hi_share": 0.9
+    },
+    "11": null,
+    "17": null
+   },
+   "rating_mean": 3.72
+  },
+  "transit": {
+   "duration": "4544",
+   "distance": "21202",
+   "fee": "5.0"
+  }
+ }
+}

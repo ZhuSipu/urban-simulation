@@ -1,0 +1,830 @@
+{
+  "五道口": {
+    "target": "q38",
+    "name": "五道口",
+    "location": "116.339336,39.991922",
+    "amap_name": "五道口购物中心",
+    "type": "购物服务;商场;购物中心",
+    "rating": "4.8",
+    "opentime": "10:00-22:00",
+    "business_area": "五道口",
+    "adname": "海淀区",
+    "bike": {
+      "distance": "2062",
+      "duration": "739"
+    },
+    "walk": {
+      "distance": "1676",
+      "duration": "1341"
+    },
+    "car": {
+      "distance": "2572",
+      "duration": "560"
+    },
+    "transit": {
+      "distance": "1676",
+      "duration": "1856",
+      "transfer": null,
+      "fee": "2.0",
+      "walk_dist": "1336"
+    },
+    "density": {
+      "餐饮": 200,
+      "购物": 125,
+      "娱乐": 75,
+      "景点": 6
+    }
+  },
+  "中关村": {
+    "target": "q38",
+    "name": "中关村",
+    "location": "116.312483,39.982001",
+    "amap_name": "中关村广场购物中心",
+    "type": "购物服务;商场;购物中心",
+    "rating": "4.0",
+    "opentime": null,
+    "business_area": "万泉河",
+    "adname": "海淀区",
+    "bike": {
+      "distance": "3841",
+      "duration": "1300"
+    },
+    "walk": {
+      "distance": "3848",
+      "duration": "3078"
+    },
+    "car": {
+      "distance": "3826",
+      "duration": "983"
+    },
+    "transit": {
+      "distance": "4241",
+      "duration": "2468",
+      "transfer": null,
+      "fee": "2.0",
+      "walk_dist": "1246"
+    },
+    "density": {
+      "餐饮": 200,
+      "购物": 200,
+      "娱乐": 100,
+      "景点": 0
+    }
+  },
+  "北京大学": {
+    "target": "q38",
+    "name": "北京大学",
+    "location": "116.310918,39.992873",
+    "amap_name": "北京大学",
+    "type": "科教文化服务;学校;高等院校",
+    "rating": null,
+    "opentime": null,
+    "business_area": "西苑",
+    "adname": "海淀区",
+    "bike": {
+      "distance": "2898",
+      "duration": "942"
+    },
+    "walk": {
+      "distance": "2900",
+      "duration": "2320"
+    },
+    "car": {
+      "distance": "3360",
+      "duration": "837"
+    },
+    "transit": {
+      "distance": "3791",
+      "duration": "2685",
+      "transfer": null,
+      "fee": "3.0",
+      "walk_dist": "2531"
+    },
+    "density": {
+      "餐饮": 18,
+      "购物": 14,
+      "娱乐": 7,
+      "景点": 54
+    }
+  },
+  "圆明园": {
+    "target": "q38",
+    "name": "圆明园",
+    "location": "116.300875,40.006502",
+    "amap_name": "圆明园遗址公园",
+    "type": "风景名胜;风景名胜;国家级景点",
+    "rating": "4.8",
+    "opentime": null,
+    "business_area": null,
+    "adname": "海淀区",
+    "bike": {
+      "distance": "3508",
+      "duration": "1147"
+    },
+    "walk": {
+      "distance": "3520",
+      "duration": "2816"
+    },
+    "car": {
+      "distance": "5214",
+      "duration": "1287"
+    },
+    "transit": {
+      "distance": "5748",
+      "duration": "3717",
+      "transfer": null,
+      "fee": "2.0",
+      "walk_dist": "2572"
+    },
+    "density": {
+      "餐饮": 1,
+      "购物": 0,
+      "娱乐": 1,
+      "景点": 25
+    }
+  },
+  "清河万象汇": {
+    "target": "q38",
+    "name": "清河万象汇",
+    "location": "116.334435,40.030181",
+    "amap_name": "北京清河万象汇",
+    "type": "购物服务;商场;购物中心",
+    "rating": "4.9",
+    "opentime": "08:00-22:00",
+    "business_area": "清河",
+    "adname": "海淀区",
+    "bike": {
+      "distance": "5931",
+      "duration": "1967"
+    },
+    "walk": {
+      "distance": "4624",
+      "duration": "3699"
+    },
+    "car": {
+      "distance": "5782",
+      "duration": "969"
+    },
+    "transit": {
+      "distance": "6473",
+      "duration": "2994",
+      "transfer": null,
+      "fee": "4.0",
+      "walk_dist": "1310"
+    },
+    "density": {
+      "餐饮": 118,
+      "购物": 75,
+      "娱乐": 27,
+      "景点": 3
+    }
+  },
+  "圣熙8号": {
+    "target": "q38",
+    "name": "圣熙8号",
+    "location": "116.354362,40.008667",
+    "amap_name": "新辰里(学清路店)",
+    "type": "购物服务;商场;购物中心",
+    "rating": "4.7",
+    "opentime": "10:00-21:30",
+    "business_area": "林萃",
+    "adname": "海淀区",
+    "bike": {
+      "distance": "3326",
+      "duration": "1111"
+    },
+    "walk": {
+      "distance": "2661",
+      "duration": "2129"
+    },
+    "car": {
+      "distance": "4725",
+      "duration": "747"
+    },
+    "transit": {
+      "distance": "3467",
+      "duration": "1904",
+      "transfer": null,
+      "fee": "2.0",
+      "walk_dist": "1106"
+    },
+    "density": {
+      "餐饮": 100,
+      "购物": 0,
+      "娱乐": 62,
+      "景点": 0
+    }
+  },
+  "上地华联": {
+    "target": "q38",
+    "name": "上地华联",
+    "location": "116.311268,40.028656",
+    "amap_name": "BHG Mall上地店",
+    "type": "购物服务;商场;购物中心",
+    "rating": "4.7",
+    "opentime": "09:30-21:30",
+    "business_area": "上地",
+    "adname": "海淀区",
+    "bike": {
+      "distance": "4931",
+      "duration": "1557"
+    },
+    "walk": {
+      "distance": "4445",
+      "duration": "3556"
+    },
+    "car": {
+      "distance": "5324",
+      "duration": "791"
+    },
+    "transit": {
+      "distance": "7397",
+      "duration": "2999",
+      "transfer": null,
+      "fee": "3.0",
+      "walk_dist": "2527"
+    },
+    "density": {
+      "餐饮": 123,
+      "购物": 108,
+      "娱乐": 48,
+      "景点": 3
+    }
+  },
+  "融科资讯中心": {
+    "target": "q38",
+    "name": "融科资讯中心",
+    "location": "116.326178,39.984098",
+    "amap_name": "融科资讯中心",
+    "type": "商务住宅;楼宇;商务写字楼",
+    "rating": null,
+    "opentime": "07:00-22:00",
+    "business_area": "中关村",
+    "adname": "海淀区",
+    "bike": {
+      "distance": "2938",
+      "duration": "947"
+    },
+    "walk": {
+      "distance": "2469",
+      "duration": "1975"
+    },
+    "car": {
+      "distance": "3192",
+      "duration": "754"
+    },
+    "transit": {
+      "distance": "5523",
+      "duration": "2544",
+      "transfer": null,
+      "fee": "2.0",
+      "walk_dist": "1049"
+    },
+    "density": {
+      "餐饮": 115,
+      "购物": 49,
+      "娱乐": 20,
+      "景点": 3
+    }
+  },
+  "奥林匹克森林公园": {
+    "target": "q39",
+    "name": "奥林匹克森林公园",
+    "location": "116.391365,40.016194",
+    "amap_name": "奥林匹克森林公园南园",
+    "type": "风景名胜;风景名胜;国家级景点",
+    "rating": "4.7",
+    "opentime": "05:00-22:00",
+    "business_area": null,
+    "adname": "朝阳区",
+    "bike": {
+      "distance": "8528",
+      "duration": "2736"
+    },
+    "walk": {
+      "distance": "6540",
+      "duration": "5232"
+    },
+    "car": {
+      "distance": "7044",
+      "duration": "1492"
+    },
+    "transit": {
+      "distance": "8846",
+      "duration": "4198",
+      "transfer": null,
+      "fee": "3.0",
+      "walk_dist": "3346"
+    },
+    "density": {
+      "餐饮": 1,
+      "购物": 0,
+      "娱乐": 5,
+      "景点": 20
+    }
+  },
+  "颐和园": {
+    "target": "q39",
+    "name": "颐和园",
+    "location": "116.275179,39.999617",
+    "amap_name": "颐和园",
+    "type": "风景名胜;风景名胜;世界遗产",
+    "rating": "4.8",
+    "opentime": null,
+    "business_area": "颐和园",
+    "adname": "海淀区",
+    "bike": {
+      "distance": "11879",
+      "duration": "3837"
+    },
+    "walk": {
+      "distance": "5253",
+      "duration": "4202"
+    },
+    "car": {
+      "distance": "13882",
+      "duration": "2536"
+    },
+    "transit": {
+      "distance": "5817",
+      "duration": "3500",
+      "transfer": null,
+      "fee": "3.0",
+      "walk_dist": "2861"
+    },
+    "density": {
+      "餐饮": 10,
+      "购物": 9,
+      "娱乐": 0,
+      "景点": 150
+    }
+  },
+  "西直门凯德Mall": {
+    "target": "q39",
+    "name": "西直门凯德Mall",
+    "location": "116.352869,39.941597",
+    "amap_name": "凯德MALL(西直门店)",
+    "type": "购物服务;商场;购物中心",
+    "rating": "4.8",
+    "opentime": "10:00-22:00",
+    "business_area": "展览路",
+    "adname": "西城区",
+    "bike": {
+      "distance": "7792",
+      "duration": "2607"
+    },
+    "walk": {
+      "distance": "7671",
+      "duration": "6137"
+    },
+    "car": {
+      "distance": "9311",
+      "duration": "1278"
+    },
+    "transit": {
+      "distance": "7644",
+      "duration": "2433",
+      "transfer": null,
+      "fee": "3.0",
+      "walk_dist": "1704"
+    },
+    "density": {
+      "餐饮": 200,
+      "购物": 100,
+      "娱乐": 58,
+      "景点": 0
+    }
+  },
+  "南锣鼓巷": {
+    "target": "q39",
+    "name": "南锣鼓巷",
+    "location": "116.402394,39.937182",
+    "amap_name": "南锣鼓巷",
+    "type": "风景名胜;风景名胜;风景名胜",
+    "rating": "4.8",
+    "opentime": "24小时营业",
+    "business_area": "安定门",
+    "adname": "东城区",
+    "bike": {
+      "distance": "11820",
+      "duration": "4015"
+    },
+    "walk": {
+      "distance": "11724",
+      "duration": "9379"
+    },
+    "car": {
+      "distance": "14214",
+      "duration": "2331"
+    },
+    "transit": {
+      "distance": "14852",
+      "duration": "4001",
+      "transfer": null,
+      "fee": "5.0",
+      "walk_dist": "2252"
+    },
+    "density": {
+      "餐饮": 200,
+      "购物": 75,
+      "娱乐": 42,
+      "景点": 25
+    }
+  },
+  "什刹海": {
+    "target": "q39",
+    "name": "什刹海",
+    "location": "116.385121,39.941893",
+    "amap_name": "什刹海",
+    "type": "风景名胜;风景名胜;国家级景点",
+    "rating": "4.8",
+    "opentime": "24小时营业",
+    "business_area": "德胜门",
+    "adname": "西城区",
+    "bike": {
+      "distance": "11188",
+      "duration": "3845"
+    },
+    "walk": {
+      "distance": "9952",
+      "duration": "7962"
+    },
+    "car": {
+      "distance": "12060",
+      "duration": "1874"
+    },
+    "transit": {
+      "distance": "11232",
+      "duration": "4462",
+      "transfer": null,
+      "fee": "4.0",
+      "walk_dist": "3362"
+    },
+    "density": {
+      "餐饮": 41,
+      "购物": 33,
+      "娱乐": 20,
+      "景点": 100
+    }
+  },
+  "香山": {
+    "target": "q39",
+    "name": "香山",
+    "location": "116.188746,39.990107",
+    "amap_name": "香山公园",
+    "type": "风景名胜;风景名胜;国家级景点",
+    "rating": "4.7",
+    "opentime": "06:00-19:30 06:00-19:00",
+    "business_area": "香山",
+    "adname": "海淀区",
+    "bike": {
+      "distance": "13757",
+      "duration": "4431"
+    },
+    "walk": {
+      "distance": "13744",
+      "duration": "10995"
+    },
+    "car": {
+      "distance": "18272",
+      "duration": "2285"
+    },
+    "transit": {
+      "distance": "18358",
+      "duration": "6370",
+      "transfer": null,
+      "fee": "7.0",
+      "walk_dist": "3648"
+    },
+    "density": {
+      "餐饮": 1,
+      "购物": 0,
+      "娱乐": 0,
+      "景点": 25
+    }
+  },
+  "知春路片区": {
+    "target": "q39",
+    "name": "知春路片区",
+    "location": "116.339960,39.976476",
+    "amap_name": "知春路(地铁站)",
+    "type": "交通设施服务;地铁站;地铁站",
+    "rating": null,
+    "opentime": null,
+    "business_area": null,
+    "adname": "海淀区",
+    "bike": {
+      "distance": "3813",
+      "duration": "1233"
+    },
+    "walk": {
+      "distance": "3308",
+      "duration": "2646"
+    },
+    "car": {
+      "distance": "4410",
+      "duration": "709"
+    },
+    "transit": {
+      "distance": "3279",
+      "duration": "1769",
+      "transfer": null,
+      "fee": "3.0",
+      "walk_dist": "1439"
+    },
+    "density": {
+      "餐饮": 125,
+      "购物": 61,
+      "娱乐": 46,
+      "景点": 1
+    }
+  },
+  "苏州桥片区": {
+    "target": "q39",
+    "name": "苏州桥片区",
+    "location": "116.308699,39.963053",
+    "amap_name": "苏州桥",
+    "type": "地名地址信息;交通地名;立交桥",
+    "rating": null,
+    "opentime": null,
+    "business_area": "万泉河",
+    "adname": "海淀区",
+    "bike": {
+      "distance": "5967",
+      "duration": "1909"
+    },
+    "walk": {
+      "distance": "5913",
+      "duration": "4730"
+    },
+    "car": {
+      "distance": "6642",
+      "duration": "1104"
+    },
+    "transit": {
+      "distance": "6733",
+      "duration": "3042",
+      "transfer": null,
+      "fee": "2.0",
+      "walk_dist": "1257"
+    },
+    "density": {
+      "餐饮": 75,
+      "购物": 56,
+      "娱乐": 0,
+      "景点": 2
+    }
+  },
+  "万柳片区": {
+    "target": "q39",
+    "name": "万柳片区",
+    "location": "116.295177,39.973771",
+    "amap_name": "万柳",
+    "type": "地名地址信息;热点地名;热点地名",
+    "rating": null,
+    "opentime": null,
+    "business_area": "万柳",
+    "adname": "海淀区",
+    "bike": {
+      "distance": "6110",
+      "duration": "2240"
+    },
+    "walk": {
+      "distance": "6044",
+      "duration": "4835"
+    },
+    "car": {
+      "distance": "6665",
+      "duration": "1122"
+    },
+    "transit": {
+      "distance": "7817",
+      "duration": "2933",
+      "transfer": null,
+      "fee": "3.0",
+      "walk_dist": "1867"
+    },
+    "density": {
+      "餐饮": 86,
+      "购物": 125,
+      "娱乐": 34,
+      "景点": 1
+    }
+  },
+  "西单": {
+    "target": "q40",
+    "name": "西单",
+    "location": "116.372960,39.910884",
+    "amap_name": "西单大悦城",
+    "type": "购物服务;商场;购物中心",
+    "rating": "4.9",
+    "opentime": "10:00-22:00",
+    "business_area": "西单",
+    "adname": "西城区",
+    "bike": {
+      "distance": "12478",
+      "duration": "4122"
+    },
+    "walk": {
+      "distance": "12478",
+      "duration": "9982"
+    },
+    "car": {
+      "distance": "13839",
+      "duration": "2251"
+    },
+    "transit": {
+      "distance": "13450",
+      "duration": "3758",
+      "transfer": null,
+      "fee": "4.0",
+      "walk_dist": "2420"
+    },
+    "density": {
+      "餐饮": 200,
+      "购物": 75,
+      "娱乐": 50,
+      "景点": 14
+    }
+  },
+  "故宫": {
+    "target": "q40",
+    "name": "故宫",
+    "location": "116.397029,39.917839",
+    "amap_name": "故宫博物院",
+    "type": "风景名胜;风景名胜;世界遗产|科教文化服务;博物馆;博物馆",
+    "rating": "4.9",
+    "opentime": null,
+    "business_area": null,
+    "adname": "东城区",
+    "bike": {
+      "distance": "14973",
+      "duration": "5091"
+    },
+    "walk": {
+      "distance": "14896",
+      "duration": "11917"
+    },
+    "car": {
+      "distance": "15495",
+      "duration": "3161"
+    },
+    "transit": {
+      "distance": "18800",
+      "duration": "6105",
+      "transfer": null,
+      "fee": "5.0",
+      "walk_dist": "3930"
+    },
+    "density": {
+      "餐饮": 7,
+      "购物": 38,
+      "娱乐": 0,
+      "景点": 175
+    }
+  },
+  "王府井": {
+    "target": "q40",
+    "name": "王府井",
+    "location": "116.412007,39.913479",
+    "amap_name": "王府井步行街",
+    "type": "购物服务;特色商业街;步行街",
+    "rating": "4.8",
+    "opentime": "24小时营业",
+    "business_area": "东单",
+    "adname": "东城区",
+    "bike": {
+      "distance": "15682",
+      "duration": "5393"
+    },
+    "walk": {
+      "distance": "15050",
+      "duration": "12040"
+    },
+    "car": {
+      "distance": "16446",
+      "duration": "3623"
+    },
+    "transit": {
+      "distance": "17904",
+      "duration": "4336",
+      "transfer": null,
+      "fee": "5.0",
+      "walk_dist": "2254"
+    },
+    "density": {
+      "餐饮": 200,
+      "购物": 100,
+      "娱乐": 75,
+      "景点": 39
+    }
+  },
+  "三里屯": {
+    "target": "q40",
+    "name": "三里屯",
+    "location": "116.453990,39.934871",
+    "amap_name": "三里屯太古里",
+    "type": "购物服务;商场;普通商场",
+    "rating": "4.9",
+    "opentime": "10:00-22:00",
+    "business_area": "三里屯",
+    "adname": "朝阳区",
+    "bike": {
+      "distance": "16752",
+      "duration": "5693"
+    },
+    "walk": {
+      "distance": "16536",
+      "duration": "13229"
+    },
+    "car": {
+      "distance": "18621",
+      "duration": "2671"
+    },
+    "transit": {
+      "distance": "20368",
+      "duration": "4172",
+      "transfer": null,
+      "fee": "5.0",
+      "walk_dist": "2092"
+    },
+    "density": {
+      "餐饮": 200,
+      "购物": 200,
+      "娱乐": 200,
+      "景点": 0
+    }
+  },
+  "望京": {
+    "target": "q40",
+    "name": "望京",
+    "location": "116.481075,39.996743",
+    "amap_name": "望京SOHO",
+    "type": "商务住宅;楼宇;商务写字楼",
+    "rating": null,
+    "opentime": "08:00-20:00",
+    "business_area": "望京",
+    "adname": "朝阳区",
+    "bike": {
+      "distance": "14823",
+      "duration": "4921"
+    },
+    "walk": {
+      "distance": "14358",
+      "duration": "11486"
+    },
+    "car": {
+      "distance": "18398",
+      "duration": "2362"
+    },
+    "transit": {
+      "distance": "15827",
+      "duration": "3850",
+      "transfer": null,
+      "fee": "5.0",
+      "walk_dist": "2476"
+    },
+    "density": {
+      "餐饮": 100,
+      "购物": 75,
+      "娱乐": 137,
+      "景点": 5
+    }
+  },
+  "国贸": {
+    "target": "q40",
+    "name": "国贸",
+    "location": "116.459288,39.910882",
+    "amap_name": "国贸商城",
+    "type": "购物服务;商场;购物中心",
+    "rating": "4.9",
+    "opentime": "10:00-21:30",
+    "business_area": "国贸",
+    "adname": "朝阳区",
+    "bike": {
+      "distance": "19058",
+      "duration": "6707"
+    },
+    "walk": {
+      "distance": "18983",
+      "duration": "15186"
+    },
+    "car": {
+      "distance": "21171",
+      "duration": "3056"
+    },
+    "transit": {
+      "distance": "21202",
+      "duration": "4784",
+      "transfer": null,
+      "fee": "5.0",
+      "walk_dist": "2332"
+    },
+    "density": {
+      "餐饮": 200,
+      "购物": 200,
+      "娱乐": 88,
+      "景点": 0
+    }
+  }
+}
