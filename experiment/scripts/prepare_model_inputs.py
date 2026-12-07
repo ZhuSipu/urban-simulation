@@ -21,21 +21,25 @@ MISSING_TOKENS = {"", "(跳过)", "没有相关信息"}
 REGISTER = "测试批次清单.csv"
 BATCH_TABLES = {f"Batch {number:02d}": f"Batch{number}_Q_Out" for number in range(1, 6)}
 REGISTER_FIELDS = ["批次编号", "接收状态", "原件", "整理表", "人数", "字段版本", "QID核查",
-                   "历史输入匹配数", "批内输入重复数", "匹配较早批次的行数"]
+                   "历史输入匹配数", "批内输入重复数", "匹配较早批次的行数", "评测资料"]
 
 
-def registered_sources():
+def read_register():
     with (CITY_DIR / REGISTER).open(encoding="utf-8-sig", newline="") as f:
         reader = csv.DictReader(f)
         rows = list(reader)
-        if reader.fieldnames != REGISTER_FIELDS or sorted(r["批次编号"] for r in rows) != list(BATCH_TABLES):
+        if reader.fieldnames not in (REGISTER_FIELDS, REGISTER_FIELDS[:-1]) or sorted(r["批次编号"] for r in rows) != list(BATCH_TABLES):
             raise ValueError("请在批次清单中为 Batch 01–05 各保留一行，并保留列名。")
+    return {row["批次编号"]: {**row, "评测资料": row.get("评测资料", "")} for row in rows}
+
+
+def registered_sources():
+    rows = read_register()
     with (ARCHIVE / "清单.csv").open(encoding="utf-8-sig", newline="") as f:
         hashes = {r["归档路径"]: r["SHA256"] for r in csv.DictReader(f)}
     sources = {}
-    for row in sorted(rows, key=lambda r: r["批次编号"]):
-        batch = row["批次编号"]
-        if row["接收状态"] == "待接收" and not any(row[field] for field in REGISTER_FIELDS[2:]):
+    for batch, row in sorted(rows.items()):
+        if row["接收状态"] == "待接收" and not any(row[field] for field in REGISTER_FIELDS[2:-1]):
             continue
         if row["接收状态"] not in ("待核查", "已接收") or not row["原件"]:
             raise ValueError(f"{batch} 的接收状态与原件记录不一致。")
@@ -51,11 +55,12 @@ def registered_sources():
 
 
 def write_register(output, sources, audit):
+    current = read_register()
     with (output / REGISTER).open("w", encoding="utf-8-sig", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=REGISTER_FIELDS, lineterminator="\n")
         writer.writeheader()
         for batch, stem in BATCH_TABLES.items():
-            row = {"批次编号": batch, "接收状态": "待接收"}
+            row = {"批次编号": batch, "接收状态": "待接收", "评测资料": current[batch]["评测资料"]}
             if batch in sources:
                 path = sources[batch]
                 info = audit["batches"][stem + ".xlsx"]
@@ -127,7 +132,8 @@ def main():
     parser.add_argument("--output", type=Path, default=CITY_DIR, help="输出目录，默认写入 data/city")
     args = parser.parse_args()
     sources = None
-    if not args.batches or args.output.resolve() == CITY_DIR:
+    shared = args.output.resolve() == CITY_DIR
+    if not args.batches or shared:
         sources = registered_sources()
         batches = list(sources.values())
         names = [BATCH_TABLES[batch] for batch in sources]
@@ -200,26 +206,33 @@ def main():
 
     keep = pd.Series([k not in seen for k in history_keys], index=history.index)
     audit["history_rows_isolated"] = int((~keep).sum())
-    audit["training_rows"] = int(keep.sum())
+    audit["history_isolated_respondent_ids"] = ids.loc[~keep].astype(int).tolist()
+    audit["history_rows_after_isolation"] = int(keep.sum())
     output = args.output
     output.mkdir(parents=True, exist_ok=True)
     note_names = sorted(set(history_notes).union(*(set(notes) for _, notes in batch_tables.values())))
 
     def write_table(directory, name, main_columns, notes):
         aligned = notes.reindex(columns=note_names, fill_value=False).astype(int)
-        pd.concat([main_columns, aligned], axis=1).to_csv(directory / name, index=False, encoding="utf-8-sig")
+        pd.concat([main_columns, aligned], axis=1).to_csv(
+            directory / name, index=False, encoding="utf-8-sig", lineterminator="\n",
+        )
 
     with TemporaryDirectory(dir=output) as tmp:
         stage = Path(tmp)
-        write_table(stage, "train.csv", pd.concat([ids, history, labels], axis=1).loc[keep], history_notes.loc[keep])
+        if not shared:
+            audit["training_rows"] = int(keep.sum())
+            write_table(stage, "train.csv", pd.concat([ids, history, labels], axis=1).loc[keep], history_notes.loc[keep])
         for name, (table, notes) in batch_tables.items():
             write_table(stage, name + ".csv", table, notes)
-        (stage / "audit.json").write_text(json.dumps(audit, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        (stage / "audit.json").write_text(
+            json.dumps(audit, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n",
+        )
         if sources is not None:
             write_register(stage, sources, audit)
         for file in sorted(stage.iterdir()):
             file.replace(output / file.name)
-    print(f"历史 {len(history)} 行，隔离 {audit['history_rows_isolated']} 行，训练表 {int(keep.sum())} 行。")
+    print(f"历史 {len(history)} 行，隔离 {audit['history_rows_isolated']} 行，隔离后候选池 {int(keep.sum())} 行。")
 
 
 if __name__ == "__main__":

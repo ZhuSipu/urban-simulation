@@ -20,10 +20,10 @@ from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 
-from project_paths import FIRST_IMPORT, SURVEY_DIR
+from project_paths import CITY_TRAINING, FIRST_IMPORT, SURVEY_DIR
 
 DEFAULT_BATCH = FIRST_IMPORT / "data" / "Batch1_Q_Out.xlsx"
-HISTORY = SURVEY_DIR / "问卷整理.csv"
+HISTORY = CITY_TRAINING
 DICTIONARY = SURVEY_DIR / "字段字典.csv"
 TARGETS = {
     "near": "leisure_a_destination",
@@ -114,7 +114,7 @@ def evaluate(history, features):
 def main():
     parser = argparse.ArgumentParser(description="按正式 Batch 字段复现历史问卷基准。")
     parser.add_argument("batch", type=Path, nargs="?", default=DEFAULT_BATCH)
-    parser.add_argument("--history", type=Path, default=HISTORY, help="含建模字段和三档标签的历史训练表")
+    parser.add_argument("--history", type=Path, default=HISTORY, help="训练表，默认使用最终训练表 train_final.csv")
     args = parser.parse_args()
 
     headers, batch_count = read_batch(args.batch)
