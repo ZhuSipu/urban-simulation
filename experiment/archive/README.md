@@ -4,9 +4,9 @@
 
 ## 查原件和版本
 
-1. 在逐文件素材对照中按「提交目录或来源」「原件路径」或「关联笔记」查阅。路径相对于仓库根目录。归档清单还保留归档前的相对路径、字节数及 SHA-256。[归档清单](清单.csv)
+1. 在逐文件素材对照中按「提交目录或来源」「原件路径」或「关联笔记」查阅。路径相对于仓库的 `experiment/` 目录。归档清单还保留归档前的相对路径、字节数及 SHA-256。[归档清单](清单.csv)
 2. 成员提交随附的 CSV、模型输入和实验输出保留为当时的版本快照。当前试验从工作数据入口选表。标为「占位」的文件只有换行，标为「链接」的条目是现存引用，能否访问按笔记登记。[数据使用说明](../docs/数据使用.md) · [待补材料](../docs/笔记/README.md#待补材料)
-3. 在仓库根目录运行 `python3 scripts/archive_catalog.py` 可复核清单。收取新的工作簿、导图、录音或代码时，先放入 `archive/YYYY-MM-DD/小组或主题/`，按实际收件日保存。将同名修订件存到独立版本目录，再运行 `python3 scripts/archive_catalog.py --add` 登记。[团队协作说明](../docs/团队协作.md)
+3. 在仓库的 `experiment/` 目录运行 `python3 scripts/archive_catalog.py` 可复核清单。收取新的工作簿、导图、录音或代码时，先放入 `archive/YYYY-MM-DD/小组或主题/`，按实际收件日保存。将同名修订件存到独立版本目录，再运行 `python3 scripts/archive_catalog.py --add` 登记。[团队协作说明](../docs/团队协作.md)
 
 早期的 `create_folds/outputs/folds_00/` 已在完整七折提交时并入 `folds/fold00/`。两个版本的三份文件只有换行差异。现有归档采用完整七折提交中的版本，早期原始字节可按 Git 提交查阅。[旧版提交](https://github.com/ZhuSipu/urban-simulation/commit/e332c004c6a6e6629abc9e6dc1291a10c8a4144f) · [已归档 fold00](2026-11-30/create_folds/outputs/folds/fold00/)
 

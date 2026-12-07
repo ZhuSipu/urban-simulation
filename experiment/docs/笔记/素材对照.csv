@@ -53,7 +53,7 @@ archive/2026-11-30/outputs/model_inputs/Batch2_Q_Out.csv,城市基准归档输�
 archive/2026-11-30/outputs/model_inputs/audit.json,城市基准归档输出,输出快照,随主题登记,docs/笔记/验证设计与基准.md,data/city/audit.json
 archive/2026-11-30/outputs/model_inputs/baseline.json,城市基准归档输出,输出快照,随主题登记,docs/笔记/验证设计与基准.md,results/城市基准_2607.json
 archive/2026-11-30/outputs/model_inputs/train.csv,城市基准归档输出,输出快照,随主题登记,docs/笔记/验证设计与基准.md,data/city/train.csv
-archive/2026-11-30/plan.md,城市赛道,成员计划,已整理,团队判断与建模假设.md,docs/笔记/验证设计与基准.md
+archive/2026-11-30/plan.md,城市赛道,成员计划,已整理,../团队判断与建模假设.md,docs/笔记/验证设计与基准.md
 archive/2026-11-30/read_data/00.md,问卷分布与背景结构,占位文件,占位,docs/笔记/人群分布与样本结构.md,
 archive/2026-11-30/read_data/analyze_distribution.py,问卷分布与背景结构,代码,随主题登记,docs/问卷分布图笔记.md,
 archive/2026-11-30/read_data/fig01_个体特征.png,问卷分布与背景结构,分析图,已整理,docs/问卷分布图笔记.md,docs/笔记/人群分布与样本结构.md
@@ -74,8 +74,8 @@ archive/2026-11-30/scripts/prepare_model_inputs.py,城市赛道归档代码,代�
 archive/2026-11-30/作业分析.md,城市赛道,成员笔记,已整理,docs/笔记/验证设计与基准.md,docs/笔记/课程方法与课堂记录.md
 archive/2026-11-30/双指标反馈下的最优平均查询次数.md,评分研究,数学笔记,历史专题,archive/2026-11-30/逆向Batch答案/街区赛道与评分材料.md,
 archive/2026-11-30/城市推演思维导图.pdf,地点与学生讨论,导图导出,已整理,docs/笔记/地点与学生表征讨论.md,data/research/XMind节点与连线.csv
-archive/2026-11-30/文档/2026-11-29-chat-transcript.txt,地点与学生讨论,讨论转录,已整理,docs/笔记/地点与学生表征讨论.md,团队判断与建模假设.md
-archive/2026-11-30/文档/2026-11-29_目的地与学生特征研究笔记.md,地点与学生讨论,成员笔记,已整理,docs/笔记/地点与学生表征讨论.md,团队判断与建模假设.md
+archive/2026-11-30/文档/2026-11-29-chat-transcript.txt,地点与学生讨论,讨论转录,已整理,docs/笔记/地点与学生表征讨论.md,../团队判断与建模假设.md
+archive/2026-11-30/文档/2026-11-29_目的地与学生特征研究笔记.md,地点与学生讨论,成员笔记,已整理,docs/笔记/地点与学生表征讨论.md,../团队判断与建模假设.md
 archive/2026-11-30/文档/README.md,地点与学生讨论,成员索引,已整理,docs/笔记/地点与学生表征讨论.md,docs/笔记/README.md
 archive/2026-11-30/文档/gpt对话链接.txt,地点与学生讨论,链接,仅存引用,docs/笔记/地点与学生表征讨论.md,docs/笔记/README.md
 archive/2026-11-30/文档/城市推演建模-地图.png,地点与学生讨论,导图配图,已整理,docs/笔记/地点与学生表征讨论.md,archive/2026-11-30/文档/城市推演建模.md
@@ -103,6 +103,6 @@ archive/2026-11-30/课程资料/笔记/1113.md,课程资料,课堂笔记,已整�
 archive/2026-11-30/课程资料/笔记/1120.md,课程资料,课堂笔记,已整理,docs/笔记/课程方法与课堂记录.md,
 archive/2026-11-30/课程资料/笔记/笔记1009.md,课程资料,课堂笔记,已整理,docs/笔记/课程方法与课堂记录.md,
 archive/2026-11-30/课程资料/课程数据说明.md,课程资料,课件文字版,已整理,docs/笔记/课程方法与课堂记录.md,data/survey/字段字典.csv
-archive/2026-11-30/课程资料/课程研究备忘录.txt,课程资料,课程备忘录,已整理,docs/深度学习与空间推演课件笔记.md,团队判断与建模假设.md
+archive/2026-11-30/课程资料/课程研究备忘录.txt,课程资料,课程备忘录,已整理,docs/深度学习与空间推演课件笔记.md,../团队判断与建模假设.md
 archive/2026-11-30/逆向Batch答案/Batch01_v3.csv,逆向 Batch 答案与评分研究,整理表,历史专题,archive/2026-11-30/逆向Batch答案/街区赛道与评分材料.md,archive/2026-11-30/街区赛道_Batch01_答案.xlsx
 archive/2026-11-30/逆向Batch答案/街区赛道与评分材料.md,逆向 Batch 答案与评分研究,整理说明,历史专题,archive/2026-11-30/逆向Batch答案/街区赛道与评分材料.md,
