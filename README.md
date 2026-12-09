@@ -2,13 +2,21 @@
 
 用学生在预测时已知的问卷信息，预测他们在近、中、远三个距离档各自最常去的校外休闲地点。项目同时研究交通条件、个人习惯和场所供给对地点选择的影响。
 
-[方法报告](#当前提交模型) · [团队判断与建模假设](团队判断与建模假设.md) · [实验批次记录](实验批次记录.md)
+[最新模型](#最新模型) · [团队判断与建模假设](团队判断与建模假设.md) · [实验批次记录](实验批次记录.md)
 
-## 当前提交模型
+## 最新模型
 
-> **[experiment/docs/方法报告_当前提交模型.md](experiment/docs/方法报告_当前提交模型.md)** — 特征构成、模型选择、7 折验证、反事实推演、已知缺陷与下一步。
+**版本按日期命名，不使用"最终版"。** 每次模型改动新增一个带日期的文件，旧版本保留在原处，报告与代码同日期并列，便于对照各版本的成绩与方法差异。
+
+| 日期 | 代码 | 报告 | 三档均值（7 折） |
+| --- | --- | --- | --- |
+| 2026-12-08 | [`model_2026-12-08.py`](experiment/scripts/model_2026-12-08.py) | [模型报告](experiment/docs/模型报告_2026-12-08.md) | 39.03% |
+
+### 2026-12-08 版
+
+> 特征构成、模型选择、7 折验证、反事实推演、已知缺陷与下一步，见 [模型报告_2026-12-08](experiment/docs/模型报告_2026-12-08.md)。
 >
-> 代码：[`experiment/scripts/final_model.py`](experiment/scripts/final_model.py)（自包含，`--train` / `--predict` / `--submit` 三种用法）。
+> 代码自包含，支持 `--train` / `--predict` / `--submit` 三种用法。
 
 | 距离档 | 份额基线 | 本模型（7 折） | 净增益 |
 | --- | --- | --- | --- |
@@ -35,7 +43,7 @@ Batch 01 有平台判分记录，隔离 14 份。Batch 02 目前有归档输入�
 
 ### 资料导航
 
-- **跑当前提交模型**　[`experiment/scripts/final_model.py`](experiment/scripts/final_model.py) · [方法报告](experiment/docs/方法报告_当前提交模型.md)
+- **跑当前提交模型**　[`experiment/scripts/model_2026-12-08.py`](experiment/scripts/model_2026-12-08.py) · [方法报告](experiment/docs/模型报告_2026-12-08.md)
 - **查分析与推演脚本**　[`experiment/scripts/analysis/`](experiment/scripts/analysis/README.md)（反事实推演、弹性分析、口径校准）
 - **看笔记或原件**　[项目笔记与素材索引](experiment/docs/笔记/README.md) · [原始素材归档](experiment/archive/README.md)
 - **看建模实验记录**　[地点表征与选择模型线](experiment/venue_representation/EXPERIMENTS.md)（11 个专题：人×地匹配、容量审计、Macro-F1 口径）· [个体特征线](experiment/only_personal_info/REPORT.md)（138 组配置）

@@ -1,14 +1,17 @@
 # -*- coding: utf-8 -*-
 """
-final_model.py  —— 线上提交得 0.4667 / 0.4556 的那套模型（Batch1 / Batch2）
+model_2026-12-08.py  —— 线上提交得 0.4667 / 0.4556 的那套模型（Batch1 / Batch2）
 
-这是当前用于竞赛提交的正式模型。自包含，只依赖 numpy / pandas / scikit-learn。
+版本：2026-12-08。命名用日期而非"最终版"——每换一次模型就新增一个日期文件，
+历史版本保留在原处，便于对照回退。
+
+自包含，只依赖 numpy / pandas / scikit-learn。
 
 用法
 ----
-    python final_model.py --train                  # 在历史 2633 份上做 7 折评估
-    python final_model.py --predict Batch1_Q_Out.xlsx --out pred_batch1.csv
-    python final_model.py --submit Batch2_Q_Out.xlsx   # 直接提交到网站并打印分数
+    python model_2026-12-08.py --train                  # 在历史 2633 份上做 7 折评估
+    python model_2026-12-08.py --predict Batch1_Q_Out.xlsx --out pred_batch1.csv
+    python model_2026-12-08.py --submit Batch2_Q_Out.xlsx   # 直接提交并打印分数
 
 模型构成
 --------
