@@ -17,8 +17,9 @@ if sys.stdout.encoding and sys.stdout.encoding.lower() not in ("utf-8", "utf8"):
 # 原始的问卷与中间产物体积较大，不随仓库分发，默认放在项目根目录下。
 # 换机器时只需设置环境变量 URBAN_DATA_ROOT 指向那份数据目录。
 #   _ROOT 下应有：Data_Out/  重新尝试/01_数据/  数据表征/  切割测试集/
-_HERE = os.path.dirname(os.path.abspath(__file__))          # .../scripts/analysis/公共
-_REPO = os.path.dirname(os.path.dirname(os.path.dirname(_HERE)))  # .../_upload_urban-simulation
+_HERE = os.path.dirname(os.path.abspath(__file__))              # .../experiment/scripts/analysis/公共
+_REPO = os.path.dirname(os.path.dirname(os.path.dirname(
+    os.path.dirname(_HERE))))                                   # 仓库根
 _ROOT = os.environ.get(
     "URBAN_DATA_ROOT",
     os.path.dirname(_REPO))                                 # 默认：仓库的上一级

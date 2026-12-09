@@ -41,12 +41,18 @@ import urllib.error
 import urllib.request
 import uuid
 
-# 本机没有全局安装 sklearn，依赖放在项目的 力大砖飞/_env/pylibs 下。
+# 数据根目录。问卷原件与中间产物体积较大，不随仓库分发，默认放在仓库的上一级；
+# 换机器时设置环境变量 URBAN_DATA_ROOT 指向那份数据目录即可。
+#   ROOT 下应有：Data_Out/  重新尝试/01_数据/  切割测试集/
+_HERE = os.path.dirname(os.path.abspath(__file__))          # .../experiment/scripts
+_REPO = os.path.dirname(os.path.dirname(_HERE))             # 仓库根
+ROOT = os.environ.get("URBAN_DATA_ROOT", os.path.dirname(_REPO))
+
+# 本机没有全局安装 sklearn，依赖放在数据目录的 力大砖飞/_env/pylibs 下。
 # 必须在 import numpy 之前把该目录插到最前面，否则系统自带的 numpy
 # 会和 pylibs 里的 scipy/sklearn 版本冲突。
-_LIBS = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(
-    os.path.abspath(__file__)))), "力大砖飞", "_env", "pylibs")
-if os.path.isdir(_LIBS):
+_LIBS = os.path.join(ROOT, "力大砖飞", "_env", "pylibs")
+if os.path.isdir(_LIBS) and _LIBS not in sys.path:
     sys.path.insert(0, _LIBS)
 
 import numpy as np  # noqa: E402
@@ -73,9 +79,7 @@ PARAMS = {
 }
 SEED = 0
 
-# 默认路径（相对本文件向上两级即项目根）
-_HERE = os.path.dirname(os.path.abspath(__file__))
-ROOT = os.path.dirname(os.path.dirname(_HERE))
+# 数据文件路径（均相对 ROOT，见文件顶部）
 P_CLEAN = os.path.join(ROOT, "Data_Out", "Clean_Final.xlsx")
 P_RAW = os.path.join(ROOT, "Data_Out", "Raw_Out.xlsx")
 D_CHOICE = os.path.join(ROOT, "重新尝试", "01_数据", "选择集与折")
