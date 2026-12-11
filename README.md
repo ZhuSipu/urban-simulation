@@ -60,7 +60,7 @@ Batch 01 有平台判分记录，隔离 14 份。Batch 02 目前有归档输入�
 
 ### 资料导航
 
-- **跑当前提交模型**　[`experiment/scripts/model_2026-12-08.py`](experiment/scripts/model_2026-12-08.py) · [方法报告](experiment/docs/模型报告_2026-12-08.md)
+- **跑当前提交模型**　[`experiment/scripts/model_2026-12-11.py`](experiment/scripts/model_2026-12-11.py) · [方法报告](experiment/docs/模型报告_2026-12-11.md) · [特征清单](experiment/docs/特征清单_2026-12-11.md)
 - **查分析与推演脚本**　[`experiment/scripts/analysis/`](experiment/scripts/analysis/README.md)（反事实推演、弹性分析、口径校准）
 - **看笔记或原件**　[项目笔记与素材索引](experiment/docs/笔记/README.md) · [原始素材归档](experiment/archive/README.md)
 - **看建模实验记录**　[地点表征与选择模型线](experiment/venue_representation/EXPERIMENTS.md)（11 个专题：人×地匹配、容量审计、Macro-F1 口径）· [个体特征线](experiment/only_personal_info/REPORT.md)（138 组配置）
